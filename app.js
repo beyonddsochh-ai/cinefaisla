@@ -428,13 +428,17 @@ function buildHomeBodyHTML() {
     <button class="btn ghost" onclick="cfCompare()">⇄ ${T('Movie face-off', 'फ़िल्मों की तुलना')}</button>
   </div>`;
 
-  const heroFilm = films.find(f => f.posterUrl) || films[0];
+  const byBuzz = (x, y) => (stats(y).n - stats(x).n) || (Number(Boolean(y.posterUrl)) - Number(Boolean(x.posterUrl))) || catalogMeta[y.id].date.localeCompare(catalogMeta[x.id].date);
+  const heroFilm = [...films].filter(f => f.posterUrl).sort(byBuzz)[0] || films[0];
+  const heroMeta = heroFilm ? catalogMeta[heroFilm.id] : null;
+  const heroTag = heroFilm ? `🔥 TRENDING #1 · ${esc(heroFilm.name)} (${heroFilm.year})${heroMeta?.extRating ? ` · ★ ${heroMeta.extRating.toFixed(1)}` : ''}` : 'PUBLIC REVIEWS. REAL VERDICTS.';
   const heroBlock = !query.trim() ? `<div class="hero">
     <div class="hero-art">${posterMedia(heroFilm || { id: 'hero', theme: 'fire' })}</div>
     <div class="hero-copy">
       <div class="eyebrow">PUBLIC REVIEWS. REAL VERDICTS.</div>
       <h1>Is it really<br><span style="color:var(--gold)">paisa vasool?</span></h1>
       <p>Discover what is trending across movies, anime, K-dramas &amp; web series — and see what the audience really felt.</p>
+      ${heroFilm ? `<p class="small" style="color:var(--gold);font-weight:700;margin-top:-4px;margin-bottom:14px">${heroTag}</p>` : ''}
       <div class="hero-actions">
         <button class="btn" onclick="${heroFilm ? `openFilm('${heroFilm.id}')` : ''}">Reveal a public verdict →</button>
         <button class="btn ghost" onclick="coming[0]&&openUpcoming(coming[0].id)">Upcoming hype</button>
@@ -442,8 +446,6 @@ function buildHomeBodyHTML() {
     </div>
   </div>
   <section id="cf18-poll" class="cf18-poll" aria-label="Daily movie poll"></section>` : '';
-
-  const byBuzz = (x, y) => (stats(y).n - stats(x).n) || (Number(Boolean(y.posterUrl)) - Number(Boolean(x.posterUrl))) || catalogMeta[y.id].date.localeCompare(catalogMeta[x.id].date);
   let shelves = '';
   if (isFiltered) {
     const sortReleased = (x, y) => {
