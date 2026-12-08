@@ -429,20 +429,67 @@ function buildHomeBodyHTML() {
   </div>`;
 
   const byBuzz = (x, y) => (stats(y).n - stats(x).n) || (Number(Boolean(y.posterUrl)) - Number(Boolean(x.posterUrl))) || catalogMeta[y.id].date.localeCompare(catalogMeta[x.id].date);
-  const heroFilm = [...films].filter(f => f.posterUrl).sort(byBuzz)[0] || films[0];
-  const heroMeta = heroFilm ? catalogMeta[heroFilm.id] : null;
-  const heroTag = heroFilm ? `🔥 TRENDING #1 · ${esc(heroFilm.name)} (${heroFilm.year})${heroMeta?.extRating ? ` · ★ ${heroMeta.extRating.toFixed(1)}` : ''}` : 'PUBLIC REVIEWS. REAL VERDICTS.';
+  const byHypeTop = (x, y) => (interest(y).hype - interest(x).hype) || ((y.extBuzz || y.tmdbBuzz || 0) - (x.extBuzz || x.tmdbBuzz || 0)) || x.date.localeCompare(y.date);
+  const heroSlides = [
+    ...[...films].filter(f => f.posterUrl).sort(byBuzz).slice(0, 2).map(item => ({ kind: 'released', item })),
+    ...[...coming].filter(f => f.posterUrl).sort(byHypeTop).slice(0, 2).map(item => ({ kind: 'upcoming', item }))
+  ];
+  if (!heroSlides.length && films[0]) heroSlides.push({ kind: 'released', item: films[0] });
+  window._cfHeroSlides = heroSlides;
+  const heroSlideMarkup = s => {
+    if (!s) return { tag: '', btnText: 'Reveal a public verdict →', btnAct: '' };
+    if (s.kind === 'upcoming') {
+      const bz = interest(s.item).n ? interest(s.item).hype : (s.item.extBuzz || s.item.tmdbBuzz || 0);
+      return {
+        tag: `🚀 HYPED UPCOMING · ${esc(s.item.name)} (${prettyDate(s.item.date)})${bz ? ` · 🔥 ${bz}/100` : ''}`,
+        btnText: 'Explore upcoming hype →',
+        btnAct: `openUpcoming('${s.item.id}')`
+      };
+    }
+    const hm = catalogMeta[s.item.id];
+    return {
+      tag: `🔥 TRENDING · ${esc(s.item.name)} (${s.item.year})${hm?.extRating ? ` · ★ ${hm.extRating.toFixed(1)}` : ''}`,
+      btnText: 'Reveal a public verdict →',
+      btnAct: `openFilm('${s.item.id}')`
+    };
+  };
+  window._cfSetHeroSlide = idx => {
+    const slides = window._cfHeroSlides || [];
+    const hero = document.querySelector('#cf-home-body .hero, .hero');
+    if (!slides.length || !hero) return;
+    const i = ((idx % slides.length) + slides.length) % slides.length;
+    window._cfHeroSlideIdx = i;
+    const s = slides[i];
+    const info = heroSlideMarkup(s);
+    const artEl = hero.querySelector('.hero-art');
+    const tagEl = hero.querySelector('.hero-slide-tag');
+    const btnEl = hero.querySelector('.hero-slide-cta');
+    if (artEl) {
+      artEl.classList.add('fading');
+      setTimeout(() => {
+        if (!artEl.isConnected) return;
+        artEl.innerHTML = posterMedia(s.item);
+        artEl.classList.remove('fading');
+      }, 180);
+    }
+    if (tagEl) tagEl.innerHTML = info.tag;
+    if (btnEl) { btnEl.textContent = info.btnText; btnEl.setAttribute('onclick', info.btnAct); }
+    hero.querySelectorAll('.hero-dot').forEach((d, di) => d.classList.toggle('active', di === i));
+  };
+  const firstSlide = heroSlides[0];
+  const firstInfo = heroSlideMarkup(firstSlide);
   const heroBlock = !query.trim() ? `<div class="hero">
-    <div class="hero-art">${posterMedia(heroFilm || { id: 'hero', theme: 'fire' })}</div>
+    <div class="hero-art">${posterMedia(firstSlide?.item || { id: 'hero', theme: 'fire' })}</div>
     <div class="hero-copy">
       <div class="eyebrow">PUBLIC REVIEWS. REAL VERDICTS.</div>
       <h1>Is it really<br><span style="color:var(--gold)">paisa vasool?</span></h1>
       <p>Discover what is trending across movies, anime, K-dramas &amp; web series — and see what the audience really felt.</p>
-      ${heroFilm ? `<p class="small" style="color:var(--gold);font-weight:700;margin-top:-4px;margin-bottom:14px">${heroTag}</p>` : ''}
+      ${firstSlide ? `<p class="small hero-slide-tag" style="color:var(--gold);font-weight:700;margin-top:-4px;margin-bottom:14px">${firstInfo.tag}</p>` : ''}
       <div class="hero-actions">
-        <button class="btn" onclick="${heroFilm ? `openFilm('${heroFilm.id}')` : ''}">Reveal a public verdict →</button>
+        <button class="btn hero-slide-cta" onclick="${firstInfo.btnAct}">${firstInfo.btnText}</button>
         <button class="btn ghost" onclick="coming[0]&&openUpcoming(coming[0].id)">Upcoming hype</button>
       </div>
+      ${heroSlides.length > 1 ? `<div class="hero-dots" aria-label="Featured movies">${heroSlides.map((s, i) => `<button type="button" class="hero-dot ${i === 0 ? 'active' : ''}" aria-label="Show ${esc(s.item.name)}" onclick="window._cfSetHeroSlide(${i})"></button>`).join('')}</div>` : ''}
     </div>
   </div>
   <section id="cf18-poll" class="cf18-poll" aria-label="Daily movie poll"></section>` : '';
@@ -1352,10 +1399,23 @@ function layoutDesktop() {
   };
 
   if (window._cfAutoSlideTimer) { clearInterval(window._cfAutoSlideTimer); window._cfAutoSlideTimer = null; }
+  if (window._cfHeroSlideTimer) { clearInterval(window._cfHeroSlideTimer); window._cfHeroSlideTimer = null; }
   if (page === 'home') {
     const host = app.querySelector('#cf-home-body') || app;
     const hero = host.querySelector(':scope > .hero'), poll = host.querySelector(':scope > .cf18-poll');
     if (hero && poll) { const w = groupWrap(hero, 'cf-layout-home-feature'); w.append(hero, poll); }
+    if (hero && (window._cfHeroSlides?.length || 0) > 1 && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      let heroPaused = false;
+      window._cfHeroSlideIdx = 0;
+      hero.addEventListener('mouseenter', () => { heroPaused = true; });
+      hero.addEventListener('mouseleave', () => { heroPaused = false; });
+      hero.addEventListener('focusin', () => { heroPaused = true; });
+      hero.addEventListener('focusout', () => { heroPaused = false; });
+      window._cfHeroSlideTimer = setInterval(() => {
+        if (heroPaused || document.hidden || !hero.isConnected) return;
+        window._cfSetHeroSlide?.((window._cfHeroSlideIdx || 0) + 1);
+      }, 4500);
+    }
     const firstRow = host.querySelector('.discovery-row');
     if (firstRow && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
       let paused = false;

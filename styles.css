@@ -425,8 +425,22 @@ main {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
 }
 
+.hero-art.fading { opacity: .18; }
+.hero-dots { display: flex; gap: 7px; align-items: center; margin-top: 14px; }
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .28);
+  cursor: pointer;
+  transition: width .22s ease, background .22s ease;
+}
+.hero-dot.active { width: 22px; background: var(--gold); }
 .hero-art {
   position: absolute;
+  transition: opacity .35s ease;
   right: 0;
   top: 0;
   height: 100%;
