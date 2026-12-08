@@ -41,10 +41,28 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json sitemap.xml title/
+          git add catalog.json sitemap.xml title/ movie/ upcoming/
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
             git commit -m "chore: auto-update movie catalog, ratings & buzz"
             git push
           fi
+
+      - name: Prepare clean Cloudflare Pages bundle
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        run: |
+          rm -rf _dist
+          mkdir -p _dist
+          cp -r index.html app.js data.js meter.js styles.css supabase-client.js catalog.json robots.txt sitemap.xml _redirects _dist/
+          for d in movie upcoming title about contact privacy terms watchlist rankings faceoff; do
+            [ -d "$d" ] && cp -r "$d" _dist/
+          done
+
+      - name: Deploy to Cloudflare Pages
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 8d2b03514a5ca4fbb094936ce0bdb029
+          command: pages deploy _dist --project-name=cinefaisla --branch=main
