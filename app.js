@@ -488,7 +488,7 @@ function buildHomeBodyHTML() {
       ? [...a].filter(f => favGroups.has(catalogMeta[f.id]?.group) && !own(f.id).after).sort(byPosterFirst(byDate)).slice(0, 10)
       : [];
     shelves = `${recList.length ? section('✨ Recommended for you', 'Based on your ratings & watchlist', recList, releaseCard) : ''}
-      ${section('🔥 Trending & Recent', 'Active & recent releases', [...a].sort(byBuzz).slice(0, 14), releaseCard)}
+      ${section('🔥 Trending & Recent', 'Active & recent releases', [...a].sort(byBuzz).slice(0, 40), releaseCard)}
       ${section('🔥 Most hyped', 'Pre-release excitement & public buzz', [...u].sort(byPosterFirst((x, y) => (interest(y).hype - interest(x).hype) || ((y.extBuzz || y.tmdbBuzz || 0) - (x.extBuzz || x.tmdbBuzz || 0)) || x.date.localeCompare(y.date))), upCard)}
       ${section('🚀 Most awaited', 'Watch intent · % waiting', [...u].sort(byPosterFirst((x, y) => (interest(y).wait - interest(x).wait) || x.date.localeCompare(y.date))), upCard)}
       ${section('📅 Coming soon', 'Release calendar', [...u].sort(byPosterFirst((x, y) => x.date.localeCompare(y.date))), upCard)}
