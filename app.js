@@ -485,7 +485,7 @@ function buildHomeBodyHTML() {
       ...coming.filter(f => cfSaved.includes(f.id)).map(f => f.group)
     ].filter(Boolean));
     const recList = favGroups.size
-      ? [...a].filter(f => favGroups.has(catalogMeta[f.id]?.group) && !own(f.id).after).sort(byPosterFirst(byDate)).slice(0, 10)
+      ? [...a].filter(f => favGroups.has(catalogMeta[f.id]?.group) && !own(f.id).after).sort(byPosterFirst(byDate)).slice(0, 40)
       : [];
     shelves = `${recList.length ? section('✨ Recommended for you', 'Based on your ratings & watchlist', recList, releaseCard) : ''}
       ${section('🔥 Trending & Recent', 'Active & recent releases', [...a].sort(byBuzz).slice(0, 40), releaseCard)}
