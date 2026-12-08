@@ -9,7 +9,7 @@ import html
 import json
 import os
 
-ROOT = r"C:\Users\Admin\.gemini\antigravity\scratch\cinefaisla"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
 def esc(s):

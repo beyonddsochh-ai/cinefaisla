@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 from datetime import date
 
-ROOT = r"C:\Users\Admin\.gemini\antigravity\scratch\cinefaisla"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 CATALOG_PATH = os.path.join(ROOT, "catalog.json")
 API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 TODAY = date.today().isoformat()
