@@ -18182,7 +18182,7 @@
       "posterType": "poster",
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
-      "extBuzz": 71
+      "extBuzz": 92
     },
     {
       "extKey": "tvmaze:89788",
@@ -18504,7 +18504,7 @@
       "source": "TMDB API",
       "id": "tu-meri-zindagi-hai",
       "theme": "noir",
-      "extBuzz": 77
+      "extBuzz": 88
     },
     {
       "extKey": "tmdb:movie:1815854",
@@ -19217,7 +19217,7 @@
       "source": "TMDB API",
       "id": "godzilla-x-kong-supernova",
       "theme": "frost",
-      "extBuzz": 42
+      "extBuzz": 99
     },
     {
       "extKey": "tmdb:movie:1600653",
@@ -19240,7 +19240,7 @@
       "source": "TMDB API",
       "id": "the-12-dates-of-christmas",
       "theme": "fire",
-      "extBuzz": 42
+      "extBuzz": 99
     },
     {
       "extKey": "tmdb:movie:953295",
@@ -19263,7 +19263,7 @@
       "source": "TMDB API",
       "id": "voltron",
       "theme": "rain",
-      "extBuzz": 42
+      "extBuzz": 97
     },
     {
       "extKey": "tmdb:movie:621304",
@@ -19309,7 +19309,7 @@
       "source": "TMDB API",
       "id": "athimanoharam",
       "theme": "neon",
-      "extBuzz": 42
+      "extBuzz": 83
     },
     {
       "extKey": "tmdb:movie:920708",
@@ -19332,7 +19332,7 @@
       "source": "TMDB API",
       "id": "v-ran-si",
       "theme": "noir",
-      "extBuzz": 42
+      "extBuzz": 99
     },
     {
       "extKey": "tmdb:movie:645708",
