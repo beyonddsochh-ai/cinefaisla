@@ -1173,12 +1173,7 @@ function startVote(id, type) {
 }
 
 function quickRate(id) {
-  selected = id;
-  page = 'film';
-  setRouteHash(`#/movie/${id}`);
-  stopPremiere();
-  render();
-  window.scrollTo(0, 0);
+  openFilm(id);
   startVote(id, 'after');
 }
 
