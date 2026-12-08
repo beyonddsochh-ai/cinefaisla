@@ -1351,10 +1351,30 @@ function layoutDesktop() {
     return [a, b];
   };
 
+  if (window._cfAutoSlideTimer) { clearInterval(window._cfAutoSlideTimer); window._cfAutoSlideTimer = null; }
   if (page === 'home') {
     const host = app.querySelector('#cf-home-body') || app;
     const hero = host.querySelector(':scope > .hero'), poll = host.querySelector(':scope > .cf18-poll');
     if (hero && poll) { const w = groupWrap(hero, 'cf-layout-home-feature'); w.append(hero, poll); }
+    const firstRow = host.querySelector('.discovery-row');
+    if (firstRow && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      let paused = false;
+      const pause = () => { paused = true; };
+      const resume = () => { paused = false; };
+      firstRow.addEventListener('mouseenter', pause);
+      firstRow.addEventListener('mouseleave', resume);
+      firstRow.addEventListener('focusin', pause);
+      firstRow.addEventListener('focusout', resume);
+      firstRow.addEventListener('touchstart', pause, { passive: true });
+      firstRow.addEventListener('touchend', () => setTimeout(resume, 2500), { passive: true });
+      window._cfAutoSlideTimer = setInterval(() => {
+        if (paused || document.hidden || !firstRow.isConnected) return;
+        const maxScroll = firstRow.scrollWidth - firstRow.clientWidth;
+        if (maxScroll <= 8) return;
+        if (firstRow.scrollLeft >= maxScroll - 8) firstRow.scrollTo({ left: 0, behavior: 'smooth' });
+        else firstRow.scrollBy({ left: Math.max(220, Math.round(firstRow.clientWidth * 0.35)), behavior: 'smooth' });
+      }, 3200);
+    }
   } else if (page === 'film') {
     const meter = app.querySelector(':scope > .premiere'), peek = app.querySelector(':scope > .cf-peek-section');
     if (!meter) return;
