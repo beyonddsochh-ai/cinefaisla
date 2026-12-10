@@ -19762,7 +19762,7 @@
       "source": "TMDB API",
       "id": "tumbbad-ii",
       "theme": "neon",
-      "extBuzz": 86
+      "extBuzz": 57
     },
     {
       "extKey": "tmdb:movie:1540136",
@@ -20498,7 +20498,7 @@
       "source": "TMDB API",
       "id": "asareeri",
       "theme": "cosmos",
-      "extBuzz": 42
+      "extBuzz": 88
     },
     {
       "extKey": "tmdb:movie:1318314",
@@ -20544,7 +20544,7 @@
       "source": "TMDB API",
       "id": "paathira-kurukkan",
       "theme": "seoul",
-      "extBuzz": 42
+      "extBuzz": 99
     },
     {
       "extKey": "tmdb:movie:1569041",
@@ -20567,7 +20567,7 @@
       "source": "TMDB API",
       "id": "padayaatra",
       "theme": "neon",
-      "extBuzz": 42
+      "extBuzz": 84
     },
     {
       "extKey": "tmdb:movie:1306500",
@@ -22224,6 +22224,58 @@
       "source": "TMDB API",
       "id": "domestic-circus",
       "theme": "noir",
+      "extBuzz": 42
+    },
+    {
+      "extKey": "tmdb:movie:1306322",
+      "name": "Spaceballs: The New One",
+      "genre": "Comedy · Sci-Fi · English",
+      "group": "Hollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2027-04-22",
+      "year": 2027,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 53,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. Wi",
+      "source": "TMDB API",
+      "id": "spaceballs-the-new-one",
+      "theme": "noir",
+      "extBuzz": 42
+    },
+    {
+      "extKey": "tmdb:movie:1718699",
+      "name": "Not Alone",
+      "genre": "Animation · Comedy · English",
+      "group": "Hollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2027-03-18",
+      "year": 2027,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 51,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+      "source": "TMDB API",
+      "id": "not-alone",
+      "theme": "storm",
       "extBuzz": 42
     }
   ]
