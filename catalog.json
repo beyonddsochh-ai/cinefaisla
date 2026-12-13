@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12",
+  "syncedAt": "2026-12-13",
   "sources": [
     "TVMaze API (CC BY-SA 4.0)",
     "Wikidata SPARQL (CC0 1.0)",
@@ -29,7 +29,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.9,
-      "extVotes": 48112,
+      "extVotes": 48119,
       "extSource": "IMDb"
     },
     {
@@ -54,7 +54,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.2,
-      "extVotes": 119771,
+      "extVotes": 119796,
       "extSource": "IMDb"
     },
     {
@@ -79,7 +79,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.9,
-      "extVotes": 113882,
+      "extVotes": 113896,
       "extSource": "IMDb"
     },
     {
@@ -104,7 +104,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 5.8,
-      "extVotes": 168078,
+      "extVotes": 168087,
       "extSource": "IMDb"
     },
     {
@@ -129,7 +129,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.4,
-      "extVotes": 493891,
+      "extVotes": 493943,
       "extSource": "IMDb"
     },
     {
@@ -154,7 +154,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.3,
-      "extVotes": 251262,
+      "extVotes": 251301,
       "extSource": "IMDb"
     },
     {
@@ -179,7 +179,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.3,
-      "extVotes": 46192,
+      "extVotes": 46205,
       "extSource": "IMDb"
     },
     {
@@ -204,7 +204,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 5.1,
-      "extVotes": 34947,
+      "extVotes": 34953,
       "extSource": "IMDb"
     },
     {
@@ -229,7 +229,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.2,
-      "extVotes": 154807,
+      "extVotes": 154866,
       "extSource": "IMDb"
     },
     {
@@ -254,7 +254,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.1,
-      "extVotes": 48516,
+      "extVotes": 48705,
       "extSource": "IMDb"
     },
     {
@@ -279,7 +279,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.4,
-      "extVotes": 813924,
+      "extVotes": 814516,
       "extSource": "IMDb"
     },
     {
@@ -304,7 +304,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.7,
-      "extVotes": 2644238,
+      "extVotes": 2644716,
       "extSource": "IMDb"
     },
     {
@@ -329,7 +329,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.2,
-      "extVotes": 1117678,
+      "extVotes": 1117954,
       "extSource": "IMDb"
     },
     {
@@ -354,7 +354,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.5,
-      "extVotes": 606787,
+      "extVotes": 607076,
       "extSource": "IMDb"
     },
     {
@@ -379,7 +379,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.5,
-      "extVotes": 264823,
+      "extVotes": 264869,
       "extSource": "IMDb"
     },
     {
@@ -404,7 +404,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.2,
-      "extVotes": 222305,
+      "extVotes": 222456,
       "extSource": "IMDb"
     },
     {
@@ -429,7 +429,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.3,
-      "extVotes": 618336,
+      "extVotes": 619934,
       "extSource": "IMDb"
     },
     {
@@ -454,7 +454,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.8,
-      "extVotes": 414301,
+      "extVotes": 415507,
       "extSource": "IMDb"
     },
     {
@@ -523,7 +523,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.8,
-      "extVotes": 229561,
+      "extVotes": 229577,
       "extSource": "IMDb"
     },
     {
@@ -548,7 +548,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.0,
-      "extVotes": 78817,
+      "extVotes": 78823,
       "extSource": "IMDb"
     },
     {
@@ -573,7 +573,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.5,
-      "extVotes": 120287,
+      "extVotes": 120293,
       "extSource": "IMDb"
     },
     {
@@ -598,7 +598,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 219970,
+      "extVotes": 220003,
       "extSource": "IMDb"
     },
     {
@@ -648,7 +648,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 464928,
+      "extVotes": 464954,
       "extSource": "IMDb"
     },
     {
@@ -673,7 +673,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.8,
-      "extVotes": 781285,
+      "extVotes": 781373,
       "extSource": "IMDb"
     },
     {
@@ -698,7 +698,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 310472,
+      "extVotes": 310508,
       "extSource": "IMDb"
     },
     {
@@ -723,7 +723,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 391017,
+      "extVotes": 391050,
       "extSource": "IMDb"
     },
     {
@@ -748,7 +748,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.8,
-      "extVotes": 163282,
+      "extVotes": 163290,
       "extSource": "IMDb"
     },
     {
@@ -773,7 +773,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 130773,
+      "extVotes": 130780,
       "extSource": "IMDb"
     },
     {
@@ -798,7 +798,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 143444,
+      "extVotes": 143459,
       "extSource": "IMDb"
     },
     {
@@ -823,7 +823,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 254468,
+      "extVotes": 254485,
       "extSource": "IMDb"
     },
     {
@@ -873,7 +873,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.4,
-      "extVotes": 390643,
+      "extVotes": 390682,
       "extSource": "IMDb"
     },
     {
@@ -898,7 +898,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.6,
-      "extVotes": 67398,
+      "extVotes": 67402,
       "extSource": "IMDb"
     },
     {
@@ -948,7 +948,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 141768,
+      "extVotes": 141779,
       "extSource": "IMDb"
     },
     {
@@ -973,7 +973,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 16731,
+      "extVotes": 16734,
       "extSource": "IMDb"
     },
     {
@@ -998,7 +998,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 554567,
+      "extVotes": 554636,
       "extSource": "IMDb"
     },
     {
@@ -1023,7 +1023,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 95073,
+      "extVotes": 95080,
       "extSource": "IMDb"
     },
     {
@@ -1048,7 +1048,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.4,
-      "extVotes": 71612,
+      "extVotes": 71618,
       "extSource": "IMDb"
     },
     {
@@ -1073,7 +1073,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 274651,
+      "extVotes": 274668,
       "extSource": "IMDb"
     },
     {
@@ -1098,7 +1098,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.9,
-      "extVotes": 13726,
+      "extVotes": 13727,
       "extSource": "IMDb"
     },
     {
@@ -1123,7 +1123,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.4,
-      "extVotes": 84823,
+      "extVotes": 84831,
       "extSource": "IMDb"
     },
     {
@@ -1148,7 +1148,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 21176,
+      "extVotes": 21177,
       "extSource": "IMDb"
     },
     {
@@ -1173,7 +1173,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 32062,
+      "extVotes": 32068,
       "extSource": "IMDb"
     },
     {
@@ -1198,7 +1198,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.8,
-      "extVotes": 85756,
+      "extVotes": 85782,
       "extSource": "IMDb"
     },
     {
@@ -1223,7 +1223,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 196864,
+      "extVotes": 196879,
       "extSource": "IMDb"
     },
     {
@@ -1248,7 +1248,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 654443,
+      "extVotes": 654486,
       "extSource": "IMDb"
     },
     {
@@ -1273,7 +1273,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 369849,
+      "extVotes": 369881,
       "extSource": "IMDb"
     },
     {
@@ -1320,7 +1320,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.8,
-      "extVotes": 479750,
+      "extVotes": 479821,
       "extSource": "IMDb"
     },
     {
@@ -1345,7 +1345,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.0,
-      "extVotes": 45251,
+      "extVotes": 45253,
       "extSource": "IMDb"
     },
     {
@@ -1395,7 +1395,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 136888,
+      "extVotes": 136914,
       "extSource": "IMDb"
     },
     {
@@ -1420,7 +1420,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.6,
-      "extVotes": 4217,
+      "extVotes": 4218,
       "extSource": "IMDb"
     },
     {
@@ -1445,7 +1445,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.7,
-      "extVotes": 42723,
+      "extVotes": 42725,
       "extSource": "IMDb"
     },
     {
@@ -1495,7 +1495,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.9,
-      "extVotes": 509329,
+      "extVotes": 509436,
       "extSource": "IMDb"
     },
     {
@@ -1520,7 +1520,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 41007,
+      "extVotes": 41013,
       "extSource": "IMDb"
     },
     {
@@ -1545,7 +1545,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 67558,
+      "extVotes": 67560,
       "extSource": "IMDb"
     },
     {
@@ -1570,7 +1570,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 206616,
+      "extVotes": 206636,
       "extSource": "IMDb"
     },
     {
@@ -1595,7 +1595,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.1,
-      "extVotes": 64815,
+      "extVotes": 64817,
       "extSource": "IMDb"
     },
     {
@@ -1620,7 +1620,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.8,
-      "extVotes": 22720,
+      "extVotes": 22726,
       "extSource": "IMDb"
     },
     {
@@ -1645,7 +1645,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 67271,
+      "extVotes": 67276,
       "extSource": "IMDb"
     },
     {
@@ -1695,7 +1695,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 30133,
+      "extVotes": 30139,
       "extSource": "IMDb"
     },
     {
@@ -1720,7 +1720,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 428282,
+      "extVotes": 428347,
       "extSource": "IMDb"
     },
     {
@@ -1770,7 +1770,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 58105,
+      "extVotes": 58116,
       "extSource": "IMDb"
     },
     {
@@ -1795,7 +1795,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 181416,
+      "extVotes": 181432,
       "extSource": "IMDb"
     },
     {
@@ -1820,7 +1820,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 30239,
+      "extVotes": 30242,
       "extSource": "IMDb"
     },
     {
@@ -1895,7 +1895,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 54042,
+      "extVotes": 54051,
       "extSource": "IMDb"
     },
     {
@@ -1920,7 +1920,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 28116,
+      "extVotes": 28117,
       "extSource": "IMDb"
     },
     {
@@ -1945,7 +1945,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 268011,
+      "extVotes": 268033,
       "extSource": "IMDb"
     },
     {
@@ -1970,7 +1970,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.0,
-      "extVotes": 73290,
+      "extVotes": 73306,
       "extSource": "IMDb"
     },
     {
@@ -1995,7 +1995,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 179790,
+      "extVotes": 179812,
       "extSource": "IMDb"
     },
     {
@@ -2020,7 +2020,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 126760,
+      "extVotes": 126768,
       "extSource": "IMDb"
     },
     {
@@ -2045,7 +2045,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 164240,
+      "extVotes": 164251,
       "extSource": "IMDb"
     },
     {
@@ -2070,7 +2070,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 392664,
+      "extVotes": 392706,
       "extSource": "IMDb"
     },
     {
@@ -2095,7 +2095,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 56885,
+      "extVotes": 56893,
       "extSource": "IMDb"
     },
     {
@@ -2120,7 +2120,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 194181,
+      "extVotes": 194194,
       "extSource": "IMDb"
     },
     {
@@ -2145,7 +2145,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 951843,
+      "extVotes": 951903,
       "extSource": "IMDb"
     },
     {
@@ -2170,7 +2170,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.6,
-      "extVotes": 380918,
+      "extVotes": 380948,
       "extSource": "IMDb"
     },
     {
@@ -2195,7 +2195,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 190004,
+      "extVotes": 190023,
       "extSource": "IMDb"
     },
     {
@@ -2220,7 +2220,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 306390,
+      "extVotes": 306417,
       "extSource": "IMDb"
     },
     {
@@ -2270,7 +2270,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 5.0,
-      "extVotes": 11532,
+      "extVotes": 11533,
       "extSource": "IMDb"
     },
     {
@@ -2295,7 +2295,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.8,
-      "extVotes": 61144,
+      "extVotes": 61146,
       "extSource": "IMDb"
     },
     {
@@ -2320,7 +2320,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 1224422,
+      "extVotes": 1224526,
       "extSource": "IMDb"
     },
     {
@@ -2345,7 +2345,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 60768,
+      "extVotes": 60772,
       "extSource": "IMDb"
     },
     {
@@ -2370,7 +2370,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 36939,
+      "extVotes": 36942,
       "extSource": "IMDb"
     },
     {
@@ -2395,7 +2395,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 363262,
+      "extVotes": 363304,
       "extSource": "IMDb"
     },
     {
@@ -2420,7 +2420,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 64464,
+      "extVotes": 64476,
       "extSource": "IMDb"
     },
     {
@@ -2445,7 +2445,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.8,
-      "extVotes": 10621,
+      "extVotes": 10626,
       "extSource": "IMDb"
     },
     {
@@ -2470,7 +2470,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.0,
-      "extVotes": 44983,
+      "extVotes": 44986,
       "extSource": "IMDb"
     },
     {
@@ -2495,7 +2495,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 552542,
+      "extVotes": 552610,
       "extSource": "IMDb"
     },
     {
@@ -2520,7 +2520,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 245079,
+      "extVotes": 245102,
       "extSource": "IMDb"
     },
     {
@@ -2545,7 +2545,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 9.2,
-      "extVotes": 2691097,
+      "extVotes": 2691405,
       "extSource": "IMDb"
     },
     {
@@ -2570,7 +2570,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 475996,
+      "extVotes": 476027,
       "extSource": "IMDb"
     },
     {
@@ -2595,7 +2595,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 394455,
+      "extVotes": 394472,
       "extSource": "IMDb"
     },
     {
@@ -2620,7 +2620,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 18483,
+      "extVotes": 18482,
       "extSource": "IMDb"
     },
     {
@@ -2645,7 +2645,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.6,
-      "extVotes": 21964,
+      "extVotes": 21968,
       "extSource": "IMDb"
     },
     {
@@ -2670,7 +2670,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.4,
-      "extVotes": 58634,
+      "extVotes": 58639,
       "extSource": "IMDb"
     },
     {
@@ -2695,7 +2695,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.8,
-      "extVotes": 23908,
+      "extVotes": 23918,
       "extSource": "IMDb"
     },
     {
@@ -2720,7 +2720,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 44673,
+      "extVotes": 44676,
       "extSource": "IMDb"
     },
     {
@@ -2745,7 +2745,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.0,
-      "extVotes": 5236,
+      "extVotes": 5237,
       "extSource": "IMDb"
     },
     {
@@ -2795,7 +2795,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 45199,
+      "extVotes": 45205,
       "extSource": "IMDb"
     },
     {
@@ -2845,7 +2845,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 251110,
+      "extVotes": 251127,
       "extSource": "IMDb"
     },
     {
@@ -2870,7 +2870,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.0,
-      "extVotes": 18450,
+      "extVotes": 18454,
       "extSource": "IMDb"
     },
     {
@@ -2895,7 +2895,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.2,
-      "extVotes": 24780,
+      "extVotes": 24784,
       "extSource": "IMDb"
     },
     {
@@ -2942,7 +2942,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.9,
-      "extVotes": 8268,
+      "extVotes": 8272,
       "extSource": "IMDb"
     },
     {
@@ -3014,7 +3014,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.1,
-      "extVotes": 2065,
+      "extVotes": 2066,
       "extSource": "IMDb"
     },
     {
@@ -3064,7 +3064,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 17053,
+      "extVotes": 17054,
       "extSource": "IMDb"
     },
     {
@@ -3114,7 +3114,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.9,
-      "extVotes": 2191,
+      "extVotes": 2192,
       "extSource": "IMDb"
     },
     {
@@ -3139,7 +3139,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.8,
-      "extVotes": 106495,
+      "extVotes": 106502,
       "extSource": "IMDb"
     },
     {
@@ -3211,7 +3211,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.0,
-      "extVotes": 24400,
+      "extVotes": 24405,
       "extSource": "IMDb"
     },
     {
@@ -3261,7 +3261,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 801565,
+      "extVotes": 801676,
       "extSource": "IMDb"
     },
     {
@@ -3286,7 +3286,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 55146,
+      "extVotes": 55154,
       "extSource": "IMDb"
     },
     {
@@ -3361,7 +3361,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 5431,
+      "extVotes": 5434,
       "extSource": "IMDb"
     },
     {
@@ -3386,7 +3386,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 15423,
+      "extVotes": 15424,
       "extSource": "IMDb"
     },
     {
@@ -3433,7 +3433,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.0,
-      "extVotes": 10398,
+      "extVotes": 10400,
       "extSource": "IMDb"
     },
     {
@@ -3458,7 +3458,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 19799,
+      "extVotes": 19802,
       "extSource": "IMDb"
     },
     {
@@ -3508,7 +3508,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.2,
-      "extVotes": 15326,
+      "extVotes": 15328,
       "extSource": "IMDb"
     },
     {
@@ -3583,7 +3583,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 47169,
+      "extVotes": 47172,
       "extSource": "IMDb"
     },
     {
@@ -3633,7 +3633,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 18187,
+      "extVotes": 18188,
       "extSource": "IMDb"
     },
     {
@@ -3658,7 +3658,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 3467,
+      "extVotes": 3469,
       "extSource": "IMDb"
     },
     {
@@ -3683,7 +3683,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 75970,
+      "extVotes": 75987,
       "extSource": "IMDb"
     },
     {
@@ -3708,7 +3708,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.0,
-      "extVotes": 5677,
+      "extVotes": 5678,
       "extSource": "IMDb"
     },
     {
@@ -3783,7 +3783,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 138357,
+      "extVotes": 138383,
       "extSource": "IMDb"
     },
     {
@@ -4002,7 +4002,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 60918,
+      "extVotes": 60932,
       "extSource": "IMDb"
     },
     {
@@ -4052,7 +4052,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 60728,
+      "extVotes": 60732,
       "extSource": "IMDb"
     },
     {
@@ -4077,7 +4077,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 59019,
+      "extVotes": 59023,
       "extSource": "IMDb"
     },
     {
@@ -4127,7 +4127,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 30576,
+      "extVotes": 30579,
       "extSource": "IMDb"
     },
     {
@@ -4152,7 +4152,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 756342,
+      "extVotes": 756430,
       "extSource": "IMDb"
     },
     {
@@ -4177,7 +4177,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 146101,
+      "extVotes": 146123,
       "extSource": "IMDb"
     },
     {
@@ -4252,7 +4252,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.9,
-      "extVotes": 3706,
+      "extVotes": 3709,
       "extSource": "IMDb"
     },
     {
@@ -4327,7 +4327,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 30395,
+      "extVotes": 30400,
       "extSource": "IMDb"
     },
     {
@@ -4402,7 +4402,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 177733,
+      "extVotes": 177743,
       "extSource": "IMDb"
     },
     {
@@ -4427,7 +4427,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 33039,
+      "extVotes": 33043,
       "extSource": "IMDb"
     },
     {
@@ -4452,7 +4452,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 11458,
+      "extVotes": 11461,
       "extSource": "IMDb"
     },
     {
@@ -4477,7 +4477,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 316947,
+      "extVotes": 316978,
       "extSource": "IMDb"
     },
     {
@@ -4502,7 +4502,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.1,
-      "extVotes": 48433,
+      "extVotes": 48437,
       "extSource": "IMDb"
     },
     {
@@ -4527,7 +4527,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.1,
-      "extVotes": 135082,
+      "extVotes": 135102,
       "extSource": "IMDb"
     },
     {
@@ -4552,7 +4552,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 348687,
+      "extVotes": 348711,
       "extSource": "IMDb"
     },
     {
@@ -4602,7 +4602,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 155851,
+      "extVotes": 155863,
       "extSource": "IMDb"
     },
     {
@@ -4652,7 +4652,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.6,
-      "extVotes": 4668,
+      "extVotes": 4669,
       "extSource": "IMDb"
     },
     {
@@ -4727,7 +4727,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 45402,
+      "extVotes": 45411,
       "extSource": "IMDb"
     },
     {
@@ -4852,7 +4852,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.9,
-      "extVotes": 5235,
+      "extVotes": 5236,
       "extSource": "IMDb"
     },
     {
@@ -4877,7 +4877,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.8,
-      "extVotes": 14152,
+      "extVotes": 14155,
       "extSource": "IMDb"
     },
     {
@@ -4902,7 +4902,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 9.0,
-      "extVotes": 1107087,
+      "extVotes": 1107169,
       "extSource": "IMDb"
     },
     {
@@ -4974,7 +4974,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.5,
-      "extVotes": 13198,
+      "extVotes": 13201,
       "extSource": "IMDb"
     },
     {
@@ -4999,7 +4999,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.7,
-      "extVotes": 10558,
+      "extVotes": 10560,
       "extSource": "IMDb"
     },
     {
@@ -5024,7 +5024,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.3,
-      "extVotes": 28287,
+      "extVotes": 28290,
       "extSource": "IMDb"
     },
     {
@@ -5121,7 +5121,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 96140,
+      "extVotes": 96151,
       "extSource": "IMDb"
     },
     {
@@ -5146,7 +5146,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 9.0,
-      "extVotes": 123038,
+      "extVotes": 123165,
       "extSource": "IMDb"
     },
     {
@@ -5196,7 +5196,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 1760790,
+      "extVotes": 1761117,
       "extSource": "IMDb"
     },
     {
@@ -5221,7 +5221,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.2,
-      "extVotes": 71850,
+      "extVotes": 71855,
       "extSource": "IMDb"
     },
     {
@@ -5271,7 +5271,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.6,
-      "extVotes": 418371,
+      "extVotes": 418488,
       "extSource": "IMDb"
     },
     {
@@ -5343,7 +5343,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.9,
-      "extVotes": 785620,
+      "extVotes": 785730,
       "extSource": "IMDb"
     },
     {
@@ -5368,7 +5368,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 5.9,
-      "extVotes": 22944,
+      "extVotes": 22945,
       "extSource": "IMDb"
     },
     {
@@ -5393,7 +5393,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 62537,
+      "extVotes": 62552,
       "extSource": "IMDb"
     },
     {
@@ -5418,7 +5418,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 7.6,
-      "extVotes": 97035,
+      "extVotes": 97062,
       "extSource": "IMDb"
     },
     {
@@ -5465,7 +5465,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.2,
-      "extVotes": 47965,
+      "extVotes": 47987,
       "extSource": "IMDb"
     },
     {
@@ -5490,7 +5490,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 9.1,
-      "extVotes": 764894,
+      "extVotes": 765147,
       "extSource": "IMDb"
     },
     {
@@ -5562,7 +5562,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 228431,
+      "extVotes": 228532,
       "extSource": "IMDb"
     },
     {
@@ -5587,7 +5587,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.5,
-      "extVotes": 125594,
+      "extVotes": 125668,
       "extSource": "IMDb"
     },
     {
@@ -5659,7 +5659,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.4,
-      "extVotes": 178337,
+      "extVotes": 178399,
       "extSource": "IMDb"
     },
     {
@@ -5684,7 +5684,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.7,
-      "extVotes": 236007,
+      "extVotes": 236070,
       "extSource": "IMDb"
     },
     {
@@ -5709,7 +5709,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 6.2,
-      "extVotes": 36532,
+      "extVotes": 36538,
       "extSource": "IMDb"
     },
     {
@@ -5756,7 +5756,7 @@
       "posterLicense": "TVMaze API (CC BY-SA 4.0 metadata; broadcaster image)",
       "posterAttribution": "TVMaze · Broadcaster Promotional",
       "extRating": 8.3,
-      "extVotes": 213082,
+      "extVotes": 213125,
       "extSource": "IMDb"
     },
     {
@@ -5856,7 +5856,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.7,
-      "extVotes": 107154,
+      "extVotes": 107160,
       "extSource": "IMDb"
     },
     {
@@ -5881,7 +5881,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.6,
-      "extVotes": 18160,
+      "extVotes": 18162,
       "extSource": "IMDb"
     },
     {
@@ -5906,7 +5906,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.4,
-      "extVotes": 9150,
+      "extVotes": 9154,
       "extSource": "IMDb"
     },
     {
@@ -5931,7 +5931,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.0,
-      "extVotes": 17356,
+      "extVotes": 17357,
       "extSource": "IMDb"
     },
     {
@@ -6125,7 +6125,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 5.0,
-      "extVotes": 53982,
+      "extVotes": 53983,
       "extSource": "IMDb"
     },
     {
@@ -6344,7 +6344,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.1,
-      "extVotes": 3687,
+      "extVotes": 3688,
       "extSource": "IMDb"
     },
     {
@@ -6391,7 +6391,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.5,
-      "extVotes": 25480,
+      "extVotes": 25489,
       "extSource": "IMDb"
     },
     {
@@ -6416,7 +6416,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.3,
-      "extVotes": 88131,
+      "extVotes": 88158,
       "extSource": "IMDb"
     },
     {
@@ -6488,7 +6488,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.1,
-      "extVotes": 2165,
+      "extVotes": 2166,
       "extSource": "IMDb"
     },
     {
@@ -6810,7 +6810,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.2,
-      "extVotes": 7889,
+      "extVotes": 7890,
       "extSource": "IMDb"
     },
     {
@@ -6860,7 +6860,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.5,
-      "extVotes": 26483,
+      "extVotes": 26488,
       "extSource": "IMDb"
     },
     {
@@ -6935,7 +6935,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 6.8,
-      "extVotes": 1722,
+      "extVotes": 1726,
       "extSource": "IMDb"
     },
     {
@@ -7007,7 +7007,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 8.0,
-      "extVotes": 18321,
+      "extVotes": 18324,
       "extSource": "IMDb"
     },
     {
@@ -7057,7 +7057,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.5,
-      "extVotes": 16019,
+      "extVotes": 16021,
       "extSource": "IMDb"
     },
     {
@@ -7104,7 +7104,7 @@
       "posterLicense": "TMDB Developer (Non-Commercial Beta)",
       "posterAttribution": "TMDB",
       "extRating": 7.8,
-      "extVotes": 18612,
+      "extVotes": 18613,
       "extSource": "IMDb"
     },
     {
@@ -7849,7 +7849,7 @@
       "id": "ramayana-rise-of-a-legend",
       "theme": "fort",
       "extRating": 8.1,
-      "extVotes": 48516,
+      "extVotes": 48705,
       "extSource": "IMDb"
     },
     {
@@ -7874,7 +7874,7 @@
       "id": "drishyam-the-conclusion",
       "theme": "cosmos",
       "extRating": 7.4,
-      "extVotes": 12908,
+      "extVotes": 13061,
       "extSource": "IMDb"
     },
     {
@@ -7899,7 +7899,7 @@
       "id": "yeh-prem-mol-liya",
       "theme": "sakura",
       "extRating": 7.8,
-      "extVotes": 9614,
+      "extVotes": 9623,
       "extSource": "IMDb"
     },
     {
@@ -7923,8 +7923,8 @@
       "source": "TMDB API",
       "id": "maatrubhumi-may-war-rest-in-peace",
       "theme": "seoul",
-      "extRating": 8.5,
-      "extVotes": 19479,
+      "extRating": 8.4,
+      "extVotes": 19631,
       "extSource": "IMDb"
     },
     {
@@ -7949,7 +7949,7 @@
       "id": "hanuman-ansh",
       "theme": "neon",
       "extRating": 8.1,
-      "extVotes": 15200,
+      "extVotes": 15294,
       "extSource": "IMDb"
     },
     {
@@ -7974,7 +7974,7 @@
       "id": "gajab-raat",
       "theme": "noir",
       "extRating": 5.9,
-      "extVotes": 3245,
+      "extVotes": 3253,
       "extSource": "IMDb"
     },
     {
@@ -7999,7 +7999,7 @@
       "id": "dhurandhar-the-revenge",
       "theme": "storm",
       "extRating": 8.2,
-      "extVotes": 76557,
+      "extVotes": 76643,
       "extSource": "IMDb"
     },
     {
@@ -8023,8 +8023,8 @@
       "source": "TMDB API",
       "id": "eetha",
       "theme": "frost",
-      "extRating": 9.0,
-      "extVotes": 5541,
+      "extRating": 8.9,
+      "extVotes": 5737,
       "extSource": "IMDb"
     },
     {
@@ -8049,7 +8049,7 @@
       "id": "dilwale-dulhania-le-jayenge",
       "theme": "fire",
       "extRating": 8.0,
-      "extVotes": 87525,
+      "extVotes": 87532,
       "extSource": "IMDb"
     },
     {
@@ -8096,7 +8096,7 @@
       "id": "like-stars-on-earth",
       "theme": "fort",
       "extRating": 8.3,
-      "extVotes": 238492,
+      "extVotes": 238519,
       "extSource": "IMDb"
     },
     {
@@ -8121,7 +8121,7 @@
       "id": "pk",
       "theme": "cosmos",
       "extRating": 8.1,
-      "extVotes": 228073,
+      "extVotes": 228088,
       "extSource": "IMDb"
     },
     {
@@ -8146,7 +8146,7 @@
       "id": "kabhi-khushi-kabhie-gham",
       "theme": "sakura",
       "extRating": 7.5,
-      "extVotes": 64500,
+      "extVotes": 64507,
       "extSource": "IMDb"
     },
     {
@@ -8171,7 +8171,7 @@
       "id": "bokshi",
       "theme": "seoul",
       "extRating": 6.8,
-      "extVotes": 602,
+      "extVotes": 604,
       "extSource": "IMDb"
     },
     {
@@ -8195,8 +8195,8 @@
       "source": "TMDB API",
       "id": "nayyi-navelli",
       "theme": "neon",
-      "extRating": 5.3,
-      "extVotes": 859,
+      "extRating": 5.2,
+      "extVotes": 980,
       "extSource": "IMDb"
     },
     {
@@ -8221,7 +8221,7 @@
       "id": "dhamaal-4",
       "theme": "noir",
       "extRating": 6.6,
-      "extVotes": 39910,
+      "extVotes": 39917,
       "extSource": "IMDb"
     },
     {
@@ -8246,7 +8246,7 @@
       "id": "my-name-is-khan",
       "theme": "storm",
       "extRating": 7.9,
-      "extVotes": 125020,
+      "extVotes": 125034,
       "extSource": "IMDb"
     },
     {
@@ -8271,7 +8271,7 @@
       "id": "daayra",
       "theme": "frost",
       "extRating": 7.3,
-      "extVotes": 12864,
+      "extVotes": 12904,
       "extSource": "IMDb"
     },
     {
@@ -8296,7 +8296,7 @@
       "id": "alpha",
       "theme": "fire",
       "extRating": 3.7,
-      "extVotes": 28930,
+      "extVotes": 28940,
       "extSource": "IMDb"
     },
     {
@@ -8321,7 +8321,7 @@
       "id": "kill",
       "theme": "rain",
       "extRating": 7.4,
-      "extVotes": 48661,
+      "extVotes": 48666,
       "extSource": "IMDb"
     },
     {
@@ -8345,8 +8345,8 @@
       "source": "TMDB API",
       "id": "dalimb",
       "theme": "fort",
-      "extRating": 7.1,
-      "extVotes": 6531,
+      "extRating": 7.0,
+      "extVotes": 6588,
       "extSource": "IMDb"
     },
     {
@@ -8371,7 +8371,7 @@
       "id": "parivarik-manuranjan",
       "theme": "cosmos",
       "extRating": 6.6,
-      "extVotes": 1524,
+      "extVotes": 1539,
       "extSource": "IMDb"
     },
     {
@@ -8396,7 +8396,7 @@
       "id": "12th-fail",
       "theme": "sakura",
       "extRating": 8.6,
-      "extVotes": 180628,
+      "extVotes": 180654,
       "extSource": "IMDb"
     },
     {
@@ -8421,7 +8421,7 @@
       "id": "gunmaaster-g9",
       "theme": "seoul",
       "extRating": 8.2,
-      "extVotes": 2506,
+      "extVotes": 2516,
       "extSource": "IMDb"
     },
     {
@@ -8446,7 +8446,7 @@
       "id": "mirzapur-the-movie",
       "theme": "neon",
       "extRating": 7.1,
-      "extVotes": 11561,
+      "extVotes": 11601,
       "extSource": "IMDb"
     },
     {
@@ -8471,7 +8471,7 @@
       "id": "meethe-mein-kya-hai",
       "theme": "noir",
       "extRating": 6.8,
-      "extVotes": 911,
+      "extVotes": 919,
       "extSource": "IMDb"
     },
     {
@@ -8496,7 +8496,7 @@
       "id": "fighter",
       "theme": "storm",
       "extRating": 6.1,
-      "extVotes": 54924,
+      "extVotes": 54931,
       "extSource": "IMDb"
     },
     {
@@ -8521,7 +8521,7 @@
       "id": "saiyaara",
       "theme": "frost",
       "extRating": 6.3,
-      "extVotes": 60747,
+      "extVotes": 60752,
       "extSource": "IMDb"
     },
     {
@@ -8546,7 +8546,7 @@
       "id": "drishyam-2",
       "theme": "fire",
       "extRating": 8.2,
-      "extVotes": 55323,
+      "extVotes": 55350,
       "extSource": "IMDb"
     },
     {
@@ -8571,7 +8571,7 @@
       "id": "kal-ho-naa-ho",
       "theme": "rain",
       "extRating": 7.9,
-      "extVotes": 83230,
+      "extVotes": 83234,
       "extSource": "IMDb"
     },
     {
@@ -8646,7 +8646,7 @@
       "id": "main-vaapas-aaunga",
       "theme": "sakura",
       "extRating": 7.9,
-      "extVotes": 14703,
+      "extVotes": 14723,
       "extSource": "IMDb"
     },
     {
@@ -8721,7 +8721,7 @@
       "id": "kuch-kuch-hota-hai",
       "theme": "noir",
       "extRating": 7.5,
-      "extVotes": 63974,
+      "extVotes": 63981,
       "extSource": "IMDb"
     },
     {
@@ -8796,7 +8796,7 @@
       "id": "vibe",
       "theme": "fire",
       "extRating": 6.5,
-      "extVotes": 4156,
+      "extVotes": 4186,
       "extSource": "IMDb"
     },
     {
@@ -8821,7 +8821,7 @@
       "id": "udta-teer",
       "theme": "rain",
       "extRating": 6.7,
-      "extVotes": 1845,
+      "extVotes": 1849,
       "extSource": "IMDb"
     },
     {
@@ -8893,7 +8893,7 @@
       "id": "bombay-stories",
       "theme": "sakura",
       "extRating": 5.7,
-      "extVotes": 1415,
+      "extVotes": 1417,
       "extSource": "IMDb"
     },
     {
@@ -8918,7 +8918,7 @@
       "id": "drishyam",
       "theme": "seoul",
       "extRating": 8.2,
-      "extVotes": 113449,
+      "extVotes": 113489,
       "extSource": "IMDb"
     },
     {
@@ -8965,7 +8965,7 @@
       "id": "veer-zaara",
       "theme": "noir",
       "extRating": 7.8,
-      "extVotes": 67846,
+      "extVotes": 67851,
       "extSource": "IMDb"
     },
     {
@@ -8990,7 +8990,7 @@
       "id": "lust-stories-3",
       "theme": "storm",
       "extRating": 5.1,
-      "extVotes": 2180,
+      "extVotes": 2184,
       "extSource": "IMDb"
     },
     {
@@ -9037,7 +9037,7 @@
       "id": "sitaare-zameen-par",
       "theme": "fire",
       "extRating": 6.9,
-      "extVotes": 34543,
+      "extVotes": 34544,
       "extSource": "IMDb"
     },
     {
@@ -9062,7 +9062,7 @@
       "id": "kartavya",
       "theme": "rain",
       "extRating": 5.4,
-      "extVotes": 4306,
+      "extVotes": 4307,
       "extSource": "IMDb"
     },
     {
@@ -9087,7 +9087,7 @@
       "id": "bajrangi-bhaijaan",
       "theme": "fort",
       "extRating": 8.1,
-      "extVotes": 115114,
+      "extVotes": 115128,
       "extSource": "IMDb"
     },
     {
@@ -9137,7 +9137,7 @@
       "id": "tumbbad",
       "theme": "sakura",
       "extRating": 8.2,
-      "extVotes": 78763,
+      "extVotes": 78772,
       "extSource": "IMDb"
     },
     {
@@ -9162,7 +9162,7 @@
       "id": "mahavatar-narsimha",
       "theme": "seoul",
       "extRating": 8.5,
-      "extVotes": 49517,
+      "extVotes": 49525,
       "extSource": "IMDb"
     },
     {
@@ -9187,7 +9187,7 @@
       "id": "sholay",
       "theme": "neon",
       "extRating": 8.1,
-      "extVotes": 64426,
+      "extVotes": 64430,
       "extSource": "IMDb"
     },
     {
@@ -9237,7 +9237,7 @@
       "id": "andhadhun",
       "theme": "storm",
       "extRating": 8.2,
-      "extVotes": 119559,
+      "extVotes": 119571,
       "extSource": "IMDb"
     },
     {
@@ -9262,7 +9262,7 @@
       "id": "mohabbatein",
       "theme": "frost",
       "extRating": 7.1,
-      "extVotes": 38309,
+      "extVotes": 38316,
       "extSource": "IMDb"
     },
     {
@@ -9287,7 +9287,7 @@
       "id": "lust-stories-2",
       "theme": "fire",
       "extRating": 5.7,
-      "extVotes": 52497,
+      "extVotes": 52498,
       "extSource": "IMDb"
     },
     {
@@ -9312,7 +9312,7 @@
       "id": "devdas",
       "theme": "rain",
       "extRating": 7.6,
-      "extVotes": 53330,
+      "extVotes": 53333,
       "extSource": "IMDb"
     },
     {
@@ -9337,7 +9337,7 @@
       "id": "toaster",
       "theme": "fort",
       "extRating": 4.7,
-      "extVotes": 4514,
+      "extVotes": 4520,
       "extSource": "IMDb"
     },
     {
@@ -9362,7 +9362,7 @@
       "id": "lagaan-once-upon-a-time-in-india",
       "theme": "cosmos",
       "extRating": 8.1,
-      "extVotes": 131267,
+      "extVotes": 131275,
       "extSource": "IMDb"
     },
     {
@@ -9387,7 +9387,7 @@
       "id": "cocktail-2",
       "theme": "sakura",
       "extRating": 6.4,
-      "extVotes": 31666,
+      "extVotes": 31685,
       "extSource": "IMDb"
     },
     {
@@ -9412,7 +9412,7 @@
       "id": "jaat",
       "theme": "seoul",
       "extRating": 6.0,
-      "extVotes": 13736,
+      "extVotes": 13737,
       "extSource": "IMDb"
     },
     {
@@ -9437,7 +9437,7 @@
       "id": "krrish",
       "theme": "neon",
       "extRating": 6.6,
-      "extVotes": 29368,
+      "extVotes": 29369,
       "extSource": "IMDb"
     },
     {
@@ -9462,7 +9462,7 @@
       "id": "awarapan-2",
       "theme": "noir",
       "extRating": 5.8,
-      "extVotes": 14986,
+      "extVotes": 14996,
       "extSource": "IMDb"
     },
     {
@@ -9537,7 +9537,7 @@
       "id": "zindagi-na-milegi-dobara",
       "theme": "fire",
       "extRating": 8.2,
-      "extVotes": 98596,
+      "extVotes": 98602,
       "extSource": "IMDb"
     },
     {
@@ -9587,7 +9587,7 @@
       "id": "aashiqui-2",
       "theme": "fort",
       "extRating": 7.1,
-      "extVotes": 39404,
+      "extVotes": 39410,
       "extSource": "IMDb"
     },
     {
@@ -9612,7 +9612,7 @@
       "id": "the-hunger-games-sunrise-on-the-reaping",
       "theme": "sakura",
       "extRating": 7.4,
-      "extVotes": 63006,
+      "extVotes": 64073,
       "extSource": "IMDb"
     },
     {
@@ -9636,8 +9636,8 @@
       "source": "TMDB API",
       "id": "clayface",
       "theme": "seoul",
-      "extRating": 7.4,
-      "extVotes": 72432,
+      "extRating": 7.3,
+      "extVotes": 74242,
       "extSource": "IMDb"
     },
     {
@@ -9662,7 +9662,7 @@
       "id": "the-man-with-the-bag",
       "theme": "neon",
       "extRating": 5.6,
-      "extVotes": 15532,
+      "extVotes": 16626,
       "extSource": "IMDb"
     },
     {
@@ -9687,7 +9687,7 @@
       "id": "whalefall",
       "theme": "noir",
       "extRating": 6.3,
-      "extVotes": 19205,
+      "extVotes": 19655,
       "extSource": "IMDb"
     },
     {
@@ -9712,7 +9712,7 @@
       "id": "street-fighter",
       "theme": "storm",
       "extRating": 5.8,
-      "extVotes": 35451,
+      "extVotes": 35882,
       "extSource": "IMDb"
     },
     {
@@ -9762,7 +9762,7 @@
       "id": "home-alone",
       "theme": "fire",
       "extRating": 7.8,
-      "extVotes": 765384,
+      "extVotes": 765817,
       "extSource": "IMDb"
     },
     {
@@ -9787,7 +9787,7 @@
       "id": "you-can-see-everything",
       "theme": "rain",
       "extRating": 8.7,
-      "extVotes": 83610,
+      "extVotes": 85233,
       "extSource": "IMDb"
     },
     {
@@ -9812,7 +9812,7 @@
       "id": "the-gallerist",
       "theme": "fort",
       "extRating": 5.5,
-      "extVotes": 4299,
+      "extVotes": 4756,
       "extSource": "IMDb"
     },
     {
@@ -9837,7 +9837,7 @@
       "id": "war-of-the-worlds",
       "theme": "cosmos",
       "extRating": 2.5,
-      "extVotes": 35277,
+      "extVotes": 35283,
       "extSource": "IMDb"
     },
     {
@@ -9862,7 +9862,7 @@
       "id": "heart-of-the-beast",
       "theme": "sakura",
       "extRating": 7.0,
-      "extVotes": 77317,
+      "extVotes": 77848,
       "extSource": "IMDb"
     },
     {
@@ -9887,7 +9887,7 @@
       "id": "resident-evil",
       "theme": "seoul",
       "extRating": 7.4,
-      "extVotes": 192365,
+      "extVotes": 193310,
       "extSource": "IMDb"
     },
     {
@@ -9912,7 +9912,7 @@
       "id": "steps",
       "theme": "neon",
       "extRating": 6.7,
-      "extVotes": 7404,
+      "extVotes": 7560,
       "extSource": "IMDb"
     },
     {
@@ -9937,7 +9937,7 @@
       "id": "hexed",
       "theme": "noir",
       "extRating": 6.6,
-      "extVotes": 5375,
+      "extVotes": 5509,
       "extSource": "IMDb"
     },
     {
@@ -9962,7 +9962,7 @@
       "id": "project-hail-mary",
       "theme": "storm",
       "extRating": 8.2,
-      "extVotes": 620918,
+      "extVotes": 622013,
       "extSource": "IMDb"
     },
     {
@@ -9987,7 +9987,7 @@
       "id": "obsession",
       "theme": "frost",
       "extRating": 7.8,
-      "extVotes": 451149,
+      "extVotes": 452071,
       "extSource": "IMDb"
     },
     {
@@ -10012,7 +10012,7 @@
       "id": "dune",
       "theme": "fire",
       "extRating": 8.0,
-      "extVotes": 1110862,
+      "extVotes": 1111492,
       "extSource": "IMDb"
     },
     {
@@ -10037,7 +10037,7 @@
       "id": "ghost-soldier",
       "theme": "rain",
       "extRating": 6.6,
-      "extVotes": 2632,
+      "extVotes": 2670,
       "extSource": "IMDb"
     },
     {
@@ -10062,7 +10062,7 @@
       "id": "way-of-the-warrior-kid",
       "theme": "fort",
       "extRating": 6.4,
-      "extVotes": 6723,
+      "extVotes": 6875,
       "extSource": "IMDb"
     },
     {
@@ -10087,7 +10087,7 @@
       "id": "in-a-holidaze",
       "theme": "cosmos",
       "extRating": 5.6,
-      "extVotes": 6197,
+      "extVotes": 6806,
       "extSource": "IMDb"
     },
     {
@@ -10112,7 +10112,7 @@
       "id": "violent-night-2",
       "theme": "sakura",
       "extRating": 6.4,
-      "extVotes": 3523,
+      "extVotes": 3849,
       "extSource": "IMDb"
     },
     {
@@ -10162,7 +10162,7 @@
       "id": "the-shawshank-redemption",
       "theme": "neon",
       "extRating": 9.3,
-      "extVotes": 3272662,
+      "extVotes": 3273057,
       "extSource": "IMDb"
     },
     {
@@ -10187,7 +10187,7 @@
       "id": "other-mommy",
       "theme": "noir",
       "extRating": 5.3,
-      "extVotes": 31947,
+      "extVotes": 32134,
       "extSource": "IMDb"
     },
     {
@@ -10212,7 +10212,7 @@
       "id": "the-dark-knight",
       "theme": "storm",
       "extRating": 9.1,
-      "extVotes": 3258325,
+      "extVotes": 3258693,
       "extSource": "IMDb"
     },
     {
@@ -10237,7 +10237,7 @@
       "id": "inception",
       "theme": "frost",
       "extRating": 8.8,
-      "extVotes": 2896967,
+      "extVotes": 2897290,
       "extSource": "IMDb"
     },
     {
@@ -10262,7 +10262,7 @@
       "id": "focker-in-law",
       "theme": "fire",
       "extRating": 6.3,
-      "extVotes": 9054,
+      "extVotes": 9337,
       "extSource": "IMDb"
     },
     {
@@ -10287,7 +10287,7 @@
       "id": "iron-man",
       "theme": "rain",
       "extRating": 7.9,
-      "extVotes": 1262405,
+      "extVotes": 1262608,
       "extSource": "IMDb"
     },
     {
@@ -10312,7 +10312,7 @@
       "id": "guarding-stars",
       "theme": "fort",
       "extRating": 6.1,
-      "extVotes": 16677,
+      "extVotes": 16996,
       "extSource": "IMDb"
     },
     {
@@ -10337,7 +10337,7 @@
       "id": "ebenezer",
       "theme": "cosmos",
       "extRating": 7.2,
-      "extVotes": 21857,
+      "extVotes": 22151,
       "extSource": "IMDb"
     },
     {
@@ -10362,7 +10362,7 @@
       "id": "the-godfather",
       "theme": "sakura",
       "extRating": 9.2,
-      "extVotes": 2277262,
+      "extVotes": 2277504,
       "extSource": "IMDb"
     },
     {
@@ -10387,7 +10387,7 @@
       "id": "the-mosquito-bowl",
       "theme": "seoul",
       "extRating": 6.6,
-      "extVotes": 13227,
+      "extVotes": 13546,
       "extSource": "IMDb"
     },
     {
@@ -10412,7 +10412,7 @@
       "id": "the-avengers",
       "theme": "neon",
       "extRating": 8.0,
-      "extVotes": 1596553,
+      "extVotes": 1596778,
       "extSource": "IMDb"
     },
     {
@@ -10437,7 +10437,7 @@
       "id": "avengers-infinity-war",
       "theme": "noir",
       "extRating": 8.4,
-      "extVotes": 1430246,
+      "extVotes": 1430617,
       "extSource": "IMDb"
     },
     {
@@ -10487,7 +10487,7 @@
       "id": "avengers-endgame",
       "theme": "frost",
       "extRating": 8.4,
-      "extVotes": 1515870,
+      "extVotes": 1516305,
       "extSource": "IMDb"
     },
     {
@@ -10512,7 +10512,7 @@
       "id": "spider-man-no-way-home",
       "theme": "fire",
       "extRating": 8.1,
-      "extVotes": 1094164,
+      "extVotes": 1094512,
       "extSource": "IMDb"
     },
     {
@@ -10537,7 +10537,7 @@
       "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
       "theme": "rain",
       "extRating": 8.9,
-      "extVotes": 2258128,
+      "extVotes": 2258404,
       "extSource": "IMDb"
     },
     {
@@ -10562,7 +10562,7 @@
       "id": "the-matrix",
       "theme": "fort",
       "extRating": 8.7,
-      "extVotes": 2299150,
+      "extVotes": 2299394,
       "extSource": "IMDb"
     },
     {
@@ -10587,7 +10587,7 @@
       "id": "the-hunger-games-catching-fire",
       "theme": "cosmos",
       "extRating": 7.5,
-      "extVotes": 799058,
+      "extVotes": 799359,
       "extSource": "IMDb"
     },
     {
@@ -10612,7 +10612,7 @@
       "id": "the-hunger-games-mockingjay-part-1",
       "theme": "sakura",
       "extRating": 6.6,
-      "extVotes": 567079,
+      "extVotes": 567345,
       "extSource": "IMDb"
     },
     {
@@ -10637,7 +10637,7 @@
       "id": "wildwood",
       "theme": "seoul",
       "extRating": 8.5,
-      "extVotes": 39206,
+      "extVotes": 40197,
       "extSource": "IMDb"
     },
     {
@@ -10662,7 +10662,7 @@
       "id": "home-alone-2-lost-in-new-york",
       "theme": "neon",
       "extRating": 6.9,
-      "extVotes": 468063,
+      "extVotes": 468269,
       "extSource": "IMDb"
     },
     {
@@ -10687,7 +10687,7 @@
       "id": "breeder",
       "theme": "noir",
       "extRating": 6.1,
-      "extVotes": 5960,
+      "extVotes": 6177,
       "extSource": "IMDb"
     },
     {
@@ -10712,7 +10712,7 @@
       "id": "wicker",
       "theme": "storm",
       "extRating": 7.2,
-      "extVotes": 17436,
+      "extVotes": 17735,
       "extSource": "IMDb"
     },
     {
@@ -10737,7 +10737,7 @@
       "id": "toy-story-5",
       "theme": "frost",
       "extRating": 7.3,
-      "extVotes": 112044,
+      "extVotes": 112171,
       "extSource": "IMDb"
     },
     {
@@ -10762,7 +10762,7 @@
       "id": "the-lord-of-the-rings-the-return-of-the-king",
       "theme": "fire",
       "extRating": 9.0,
-      "extVotes": 2212849,
+      "extVotes": 2213088,
       "extSource": "IMDb"
     },
     {
@@ -10787,7 +10787,7 @@
       "id": "the-hunger-games-the-ballad-of-songbirds-snakes",
       "theme": "rain",
       "extRating": 6.6,
-      "extVotes": 205029,
+      "extVotes": 205289,
       "extSource": "IMDb"
     },
     {
@@ -10812,7 +10812,7 @@
       "id": "a-dog-s-perfect-christmas",
       "theme": "fort",
       "extRating": 6.4,
-      "extVotes": 6066,
+      "extVotes": 6164,
       "extSource": "IMDb"
     },
     {
@@ -10837,7 +10837,7 @@
       "id": "the-further-mis-adventures-of-cliff-booth",
       "theme": "cosmos",
       "extRating": 7.7,
-      "extVotes": 7891,
+      "extVotes": 8053,
       "extSource": "IMDb"
     },
     {
@@ -10862,7 +10862,7 @@
       "id": "the-dog-stars",
       "theme": "sakura",
       "extRating": 6.2,
-      "extVotes": 44978,
+      "extVotes": 45598,
       "extSource": "IMDb"
     },
     {
@@ -10887,7 +10887,7 @@
       "id": "fight-club",
       "theme": "seoul",
       "extRating": 8.8,
-      "extVotes": 2691014,
+      "extVotes": 2691383,
       "extSource": "IMDb"
     },
     {
@@ -10912,7 +10912,7 @@
       "id": "ray-gunn",
       "theme": "neon",
       "extRating": 7.6,
-      "extVotes": 1016,
+      "extVotes": 1082,
       "extSource": "IMDb"
     },
     {
@@ -10937,7 +10937,7 @@
       "id": "the-batman",
       "theme": "noir",
       "extRating": 7.8,
-      "extVotes": 962361,
+      "extVotes": 962524,
       "extSource": "IMDb"
     },
     {
@@ -10962,7 +10962,7 @@
       "id": "the-end-of-oak-street",
       "theme": "storm",
       "extRating": 6.1,
-      "extVotes": 123161,
+      "extVotes": 123652,
       "extSource": "IMDb"
     },
     {
@@ -10987,7 +10987,7 @@
       "id": "the-green-mile",
       "theme": "frost",
       "extRating": 8.6,
-      "extVotes": 1601164,
+      "extVotes": 1601351,
       "extSource": "IMDb"
     },
     {
@@ -11034,7 +11034,7 @@
       "id": "blade-runner-2049",
       "theme": "rain",
       "extRating": 8.0,
-      "extVotes": 780960,
+      "extVotes": 781169,
       "extSource": "IMDb"
     },
     {
@@ -11059,7 +11059,7 @@
       "id": "zootopia-2",
       "theme": "fort",
       "extRating": 7.3,
-      "extVotes": 162143,
+      "extVotes": 162239,
       "extSource": "IMDb"
     },
     {
@@ -11084,7 +11084,7 @@
       "id": "titanic",
       "theme": "cosmos",
       "extRating": 8.0,
-      "extVotes": 1423064,
+      "extVotes": 1423201,
       "extSource": "IMDb"
     },
     {
@@ -11109,7 +11109,7 @@
       "id": "coyote-vs-acme",
       "theme": "sakura",
       "extRating": 7.2,
-      "extVotes": 56147,
+      "extVotes": 56317,
       "extSource": "IMDb"
     },
     {
@@ -11134,7 +11134,7 @@
       "id": "backrooms",
       "theme": "neon",
       "extRating": 6.7,
-      "extVotes": 262102,
+      "extVotes": 262612,
       "extSource": "IMDb"
     },
     {
@@ -11159,7 +11159,7 @@
       "id": "pulp-fiction",
       "theme": "noir",
       "extRating": 8.8,
-      "extVotes": 2488347,
+      "extVotes": 2488579,
       "extSource": "IMDb"
     },
     {
@@ -11184,7 +11184,7 @@
       "id": "thunderbolts",
       "theme": "storm",
       "extRating": 7.1,
-      "extVotes": 318744,
+      "extVotes": 319109,
       "extSource": "IMDb"
     },
     {
@@ -11209,7 +11209,7 @@
       "id": "how-the-grinch-stole-christmas",
       "theme": "frost",
       "extRating": 6.4,
-      "extVotes": 340276,
+      "extVotes": 340446,
       "extSource": "IMDb"
     },
     {
@@ -11234,7 +11234,7 @@
       "id": "klara-and-the-sun",
       "theme": "fire",
       "extRating": 6.3,
-      "extVotes": 4081,
+      "extVotes": 4482,
       "extSource": "IMDb"
     },
     {
@@ -11259,7 +11259,7 @@
       "id": "avatar-aang-the-last-airbender",
       "theme": "rain",
       "extRating": 7.7,
-      "extVotes": 35225,
+      "extVotes": 35279,
       "extSource": "IMDb"
     },
     {
@@ -11284,7 +11284,7 @@
       "id": "die-hard",
       "theme": "fort",
       "extRating": 8.2,
-      "extVotes": 1047798,
+      "extVotes": 1047997,
       "extSource": "IMDb"
     },
     {
@@ -11309,7 +11309,7 @@
       "id": "avengers-age-of-ultron",
       "theme": "cosmos",
       "extRating": 7.3,
-      "extVotes": 1034442,
+      "extVotes": 1034694,
       "extSource": "IMDb"
     },
     {
@@ -11334,7 +11334,7 @@
       "id": "star-wars",
       "theme": "sakura",
       "extRating": 8.6,
-      "extVotes": 1601035,
+      "extVotes": 1601171,
       "extSource": "IMDb"
     },
     {
@@ -11359,7 +11359,7 @@
       "id": "spider-man-across-the-spider-verse",
       "theme": "seoul",
       "extRating": 8.5,
-      "extVotes": 565955,
+      "extVotes": 566151,
       "extSource": "IMDb"
     },
     {
@@ -11383,8 +11383,8 @@
       "source": "TMDB API",
       "id": "scene",
       "theme": "cosmos",
-      "extRating": 7.9,
-      "extVotes": 9738,
+      "extRating": 7.8,
+      "extVotes": 10155,
       "extSource": "IMDb"
     },
     {
@@ -11409,7 +11409,7 @@
       "id": "jailer-2",
       "theme": "sakura",
       "extRating": 7.6,
-      "extVotes": 23907,
+      "extVotes": 23993,
       "extSource": "IMDb"
     },
     {
@@ -11434,7 +11434,7 @@
       "id": "vrushakarma",
       "theme": "seoul",
       "extRating": 6.4,
-      "extVotes": 458,
+      "extVotes": 475,
       "extSource": "IMDb"
     },
     {
@@ -11459,7 +11459,7 @@
       "id": "mookuthi-amman-2",
       "theme": "neon",
       "extRating": 6.6,
-      "extVotes": 5619,
+      "extVotes": 5651,
       "extSource": "IMDb"
     },
     {
@@ -11484,7 +11484,7 @@
       "id": "pradhama-drishtiya-kuttakkar",
       "theme": "noir",
       "extRating": 7.4,
-      "extVotes": 7657,
+      "extVotes": 7698,
       "extSource": "IMDb"
     },
     {
@@ -11509,7 +11509,7 @@
       "id": "o-m-operation-mole",
       "theme": "storm",
       "extRating": 8.7,
-      "extVotes": 14239,
+      "extVotes": 14254,
       "extSource": "IMDb"
     },
     {
@@ -11534,7 +11534,7 @@
       "id": "toxic",
       "theme": "frost",
       "extRating": 3.9,
-      "extVotes": 30058,
+      "extVotes": 30068,
       "extSource": "IMDb"
     },
     {
@@ -11559,7 +11559,7 @@
       "id": "ranabaali",
       "theme": "fire",
       "extRating": 6.6,
-      "extVotes": 7514,
+      "extVotes": 7529,
       "extSource": "IMDb"
     },
     {
@@ -11584,7 +11584,7 @@
       "id": "blast",
       "theme": "rain",
       "extRating": 7.2,
-      "extVotes": 18272,
+      "extVotes": 18280,
       "extSource": "IMDb"
     },
     {
@@ -11634,7 +11634,7 @@
       "id": "vishwanath-sons",
       "theme": "cosmos",
       "extRating": 7.1,
-      "extVotes": 11084,
+      "extVotes": 11121,
       "extSource": "IMDb"
     },
     {
@@ -11681,7 +11681,7 @@
       "id": "train",
       "theme": "seoul",
       "extRating": 6.4,
-      "extVotes": 235,
+      "extVotes": 248,
       "extSource": "IMDb"
     },
     {
@@ -11706,7 +11706,7 @@
       "id": "i-m-game",
       "theme": "neon",
       "extRating": 5.9,
-      "extVotes": 6027,
+      "extVotes": 6033,
       "extSource": "IMDb"
     },
     {
@@ -11756,7 +11756,7 @@
       "id": "mandaadi",
       "theme": "storm",
       "extRating": 7.9,
-      "extVotes": 12705,
+      "extVotes": 12715,
       "extSource": "IMDb"
     },
     {
@@ -11781,7 +11781,7 @@
       "id": "the-paradise",
       "theme": "frost",
       "extRating": 5.5,
-      "extVotes": 11943,
+      "extVotes": 11957,
       "extSource": "IMDb"
     },
     {
@@ -11805,8 +11805,8 @@
       "source": "TMDB API",
       "id": "makkal-kaavalan",
       "theme": "fire",
-      "extRating": 9.0,
-      "extVotes": 2457,
+      "extRating": 8.9,
+      "extVotes": 2508,
       "extSource": "IMDb"
     },
     {
@@ -11831,7 +11831,7 @@
       "id": "karuppu",
       "theme": "rain",
       "extRating": 6.1,
-      "extVotes": 12931,
+      "extVotes": 12960,
       "extSource": "IMDb"
     },
     {
@@ -11906,7 +11906,7 @@
       "id": "baththa",
       "theme": "sakura",
       "extRating": 8.5,
-      "extVotes": 16486,
+      "extVotes": 16559,
       "extSource": "IMDb"
     },
     {
@@ -11931,7 +11931,7 @@
       "id": "alias-rukmini",
       "theme": "seoul",
       "extRating": 9.2,
-      "extVotes": 2167,
+      "extVotes": 2185,
       "extSource": "IMDb"
     },
     {
@@ -11956,7 +11956,7 @@
       "id": "dc",
       "theme": "neon",
       "extRating": 7.8,
-      "extVotes": 11034,
+      "extVotes": 11053,
       "extSource": "IMDb"
     },
     {
@@ -12006,7 +12006,7 @@
       "id": "mayan-chapter-1",
       "theme": "storm",
       "extRating": 7.4,
-      "extVotes": 322,
+      "extVotes": 356,
       "extSource": "IMDb"
     },
     {
@@ -12031,7 +12031,7 @@
       "id": "peddi",
       "theme": "frost",
       "extRating": 5.1,
-      "extVotes": 9810,
+      "extVotes": 9814,
       "extSource": "IMDb"
     },
     {
@@ -12056,7 +12056,7 @@
       "id": "aakasamlo-oka-tara",
       "theme": "fire",
       "extRating": 8.6,
-      "extVotes": 1954,
+      "extVotes": 1972,
       "extSource": "IMDb"
     },
     {
@@ -12081,7 +12081,7 @@
       "id": "premada-oorali",
       "theme": "rain",
       "extRating": 7.2,
-      "extVotes": 2568,
+      "extVotes": 2573,
       "extSource": "IMDb"
     },
     {
@@ -12105,8 +12105,8 @@
       "source": "TMDB API",
       "id": "jana-nayagan",
       "theme": "fort",
-      "extRating": 5.0,
-      "extVotes": 7614,
+      "extRating": 5.1,
+      "extVotes": 7619,
       "extSource": "IMDb"
     },
     {
@@ -12131,7 +12131,7 @@
       "id": "modha-rathri",
       "theme": "cosmos",
       "extRating": 7.5,
-      "extVotes": 5431,
+      "extVotes": 5438,
       "extSource": "IMDb"
     },
     {
@@ -12156,7 +12156,7 @@
       "id": "irumudi",
       "theme": "sakura",
       "extRating": 7.0,
-      "extVotes": 6591,
+      "extVotes": 6596,
       "extSource": "IMDb"
     },
     {
@@ -12206,7 +12206,7 @@
       "id": "bethlehem-kudumba-unit",
       "theme": "neon",
       "extRating": 8.0,
-      "extVotes": 13228,
+      "extVotes": 13254,
       "extSource": "IMDb"
     },
     {
@@ -12256,7 +12256,7 @@
       "id": "bachelor-party-d-eux",
       "theme": "storm",
       "extRating": 4.4,
-      "extVotes": 135,
+      "extVotes": 136,
       "extSource": "IMDb"
     },
     {
@@ -12306,7 +12306,7 @@
       "id": "418",
       "theme": "fire",
       "extRating": 6.9,
-      "extVotes": 4131,
+      "extVotes": 4164,
       "extSource": "IMDb"
     },
     {
@@ -12331,7 +12331,7 @@
       "id": "dorothy",
       "theme": "rain",
       "extRating": 7.6,
-      "extVotes": 7003,
+      "extVotes": 7021,
       "extSource": "IMDb"
     },
     {
@@ -12378,7 +12378,7 @@
       "id": "b-hubali-the-beginning",
       "theme": "cosmos",
       "extRating": 8.0,
-      "extVotes": 158432,
+      "extVotes": 158450,
       "extSource": "IMDb"
     },
     {
@@ -12403,7 +12403,7 @@
       "id": "haiku",
       "theme": "sakura",
       "extRating": 6.1,
-      "extVotes": 1504,
+      "extVotes": 1512,
       "extSource": "IMDb"
     },
     {
@@ -12428,7 +12428,7 @@
       "id": "k-g-f-chapter-2",
       "theme": "seoul",
       "extRating": 8.2,
-      "extVotes": 174612,
+      "extVotes": 174629,
       "extSource": "IMDb"
     },
     {
@@ -12453,7 +12453,7 @@
       "id": "ene-repeat",
       "theme": "neon",
       "extRating": 7.2,
-      "extVotes": 2149,
+      "extVotes": 2152,
       "extSource": "IMDb"
     },
     {
@@ -12478,7 +12478,7 @@
       "id": "idhayam-murali",
       "theme": "noir",
       "extRating": 6.9,
-      "extVotes": 6712,
+      "extVotes": 6720,
       "extSource": "IMDb"
     },
     {
@@ -12503,7 +12503,7 @@
       "id": "b-hubali-2-the-conclusion",
       "theme": "storm",
       "extRating": 8.2,
-      "extVotes": 138491,
+      "extVotes": 138506,
       "extSource": "IMDb"
     },
     {
@@ -12528,7 +12528,7 @@
       "id": "devara-part-1",
       "theme": "frost",
       "extRating": 6.0,
-      "extVotes": 24229,
+      "extVotes": 24233,
       "extSource": "IMDb"
     },
     {
@@ -12553,7 +12553,7 @@
       "id": "all-we-imagine-as-light",
       "theme": "fire",
       "extRating": 7.0,
-      "extVotes": 14635,
+      "extVotes": 14638,
       "extSource": "IMDb"
     },
     {
@@ -12578,7 +12578,7 @@
       "id": "kara",
       "theme": "rain",
       "extRating": 6.7,
-      "extVotes": 6664,
+      "extVotes": 6669,
       "extSource": "IMDb"
     },
     {
@@ -12603,7 +12603,7 @@
       "id": "jailer",
       "theme": "fort",
       "extRating": 7.2,
-      "extVotes": 50015,
+      "extVotes": 50040,
       "extSource": "IMDb"
     },
     {
@@ -12627,8 +12627,8 @@
       "source": "TMDB API",
       "id": "orijinal",
       "theme": "cosmos",
-      "extRating": 6.3,
-      "extVotes": 1197,
+      "extRating": 6.4,
+      "extVotes": 1220,
       "extSource": "IMDb"
     },
     {
@@ -12652,8 +12652,8 @@
       "source": "TMDB API",
       "id": "itllu-arjuna",
       "theme": "sakura",
-      "extRating": 9.7,
-      "extVotes": 2035,
+      "extRating": 9.5,
+      "extVotes": 2066,
       "extSource": "IMDb"
     },
     {
@@ -12678,7 +12678,7 @@
       "id": "summer-holidays",
       "theme": "seoul",
       "extRating": 8.8,
-      "extVotes": 1198,
+      "extVotes": 1230,
       "extSource": "IMDb"
     },
     {
@@ -12703,7 +12703,7 @@
       "id": "drishyam-3",
       "theme": "neon",
       "extRating": 6.5,
-      "extVotes": 6698,
+      "extVotes": 6709,
       "extSource": "IMDb"
     },
     {
@@ -12728,7 +12728,7 @@
       "id": "k-g-f-chapter-1",
       "theme": "noir",
       "extRating": 8.1,
-      "extVotes": 115360,
+      "extVotes": 115370,
       "extSource": "IMDb"
     },
     {
@@ -12753,7 +12753,7 @@
       "id": "leo",
       "theme": "storm",
       "extRating": 7.2,
-      "extVotes": 76007,
+      "extVotes": 76019,
       "extSource": "IMDb"
     },
     {
@@ -12778,7 +12778,7 @@
       "id": "dridam",
       "theme": "frost",
       "extRating": 7.0,
-      "extVotes": 6034,
+      "extVotes": 6037,
       "extSource": "IMDb"
     },
     {
@@ -12803,7 +12803,7 @@
       "id": "anbil-avan",
       "theme": "fire",
       "extRating": 6.9,
-      "extVotes": 3282,
+      "extVotes": 3299,
       "extSource": "IMDb"
     },
     {
@@ -12828,7 +12828,7 @@
       "id": "cult",
       "theme": "rain",
       "extRating": 3.5,
-      "extVotes": 902,
+      "extVotes": 903,
       "extSource": "IMDb"
     },
     {
@@ -12852,8 +12852,8 @@
       "source": "TMDB API",
       "id": "bhogi",
       "theme": "fort",
-      "extRating": 9.5,
-      "extVotes": 1025,
+      "extRating": 8.5,
+      "extVotes": 1049,
       "extSource": "IMDb"
     },
     {
@@ -12878,7 +12878,7 @@
       "id": "youth",
       "theme": "cosmos",
       "extRating": 7.0,
-      "extVotes": 9578,
+      "extVotes": 9582,
       "extSource": "IMDb"
     },
     {
@@ -12953,7 +12953,7 @@
       "id": "salaar-part-1-ceasefire",
       "theme": "neon",
       "extRating": 6.7,
-      "extVotes": 80854,
+      "extVotes": 80858,
       "extSource": "IMDb"
     },
     {
@@ -12978,7 +12978,7 @@
       "id": "lucky-baskhar",
       "theme": "noir",
       "extRating": 8.0,
-      "extVotes": 44766,
+      "extVotes": 44772,
       "extSource": "IMDb"
     },
     {
@@ -13003,7 +13003,7 @@
       "id": "don-t-trouble-the-trouble",
       "theme": "storm",
       "extRating": 5.7,
-      "extVotes": 938,
+      "extVotes": 946,
       "extSource": "IMDb"
     },
     {
@@ -13027,7 +13027,7 @@
       "source": "TMDB API",
       "id": "maa-inti-bangaram",
       "theme": "frost",
-      "extRating": 7.2,
+      "extRating": 7.3,
       "extVotes": 8455,
       "extSource": "IMDb"
     },
@@ -13053,7 +13053,7 @@
       "id": "mollywood-times",
       "theme": "fire",
       "extRating": 7.2,
-      "extVotes": 6210,
+      "extVotes": 6221,
       "extSource": "IMDb"
     },
     {
@@ -13078,7 +13078,7 @@
       "id": "hail-mary",
       "theme": "rain",
       "extRating": 7.6,
-      "extVotes": 1088,
+      "extVotes": 1092,
       "extSource": "IMDb"
     },
     {
@@ -13178,7 +13178,7 @@
       "id": "vikram",
       "theme": "seoul",
       "extRating": 8.3,
-      "extVotes": 92401,
+      "extVotes": 92416,
       "extSource": "IMDb"
     },
     {
@@ -13202,8 +13202,8 @@
       "source": "TMDB API",
       "id": "desu7",
       "theme": "seoul",
-      "extRating": 5.3,
-      "extVotes": 309,
+      "extRating": 5.2,
+      "extVotes": 318,
       "extSource": "IMDb"
     },
     {
@@ -13228,7 +13228,7 @@
       "id": "dispassionate-love",
       "theme": "neon",
       "extRating": 4.6,
-      "extVotes": 361,
+      "extVotes": 362,
       "extSource": "IMDb"
     },
     {
@@ -13300,7 +13300,7 @@
       "id": "sadhak-bamakhyapa",
       "theme": "frost",
       "extRating": 9.2,
-      "extVotes": 733,
+      "extVotes": 742,
       "extSource": "IMDb"
     },
     {
@@ -13325,7 +13325,7 @@
       "id": "carry-on-jatta-4",
       "theme": "fire",
       "extRating": 4.6,
-      "extVotes": 3868,
+      "extVotes": 3869,
       "extSource": "IMDb"
     },
     {
@@ -13425,7 +13425,7 @@
       "id": "pather-panchali",
       "theme": "sakura",
       "extRating": 8.2,
-      "extVotes": 42709,
+      "extVotes": 42714,
       "extSource": "IMDb"
     },
     {
@@ -13449,8 +13449,8 @@
       "source": "TMDB API",
       "id": "gondhal",
       "theme": "seoul",
-      "extRating": 8.2,
-      "extVotes": 13124,
+      "extRating": 8.1,
+      "extVotes": 13130,
       "extSource": "IMDb"
     },
     {
@@ -13500,7 +13500,7 @@
       "id": "bonolota-express",
       "theme": "noir",
       "extRating": 8.6,
-      "extVotes": 3718,
+      "extVotes": 3722,
       "extSource": "IMDb"
     },
     {
@@ -13550,7 +13550,7 @@
       "id": "monpura",
       "theme": "frost",
       "extRating": 8.7,
-      "extVotes": 10109,
+      "extVotes": 10110,
       "extSource": "IMDb"
     },
     {
@@ -13697,7 +13697,7 @@
       "id": "nay-varan-bhat-loncha-kon-nai-koncha",
       "theme": "seoul",
       "extRating": 6.3,
-      "extVotes": 802,
+      "extVotes": 803,
       "extSource": "IMDb"
     },
     {
@@ -13722,7 +13722,7 @@
       "id": "the-legend-of-maula-jatt",
       "theme": "neon",
       "extRating": 8.4,
-      "extVotes": 11853,
+      "extVotes": 11854,
       "extSource": "IMDb"
     },
     {
@@ -13747,7 +13747,7 @@
       "id": "gandu",
       "theme": "noir",
       "extRating": 5.3,
-      "extVotes": 3104,
+      "extVotes": 3105,
       "extSource": "IMDb"
     },
     {
@@ -13794,7 +13794,7 @@
       "id": "the-world-of-apu",
       "theme": "frost",
       "extRating": 8.4,
-      "extVotes": 21016,
+      "extVotes": 21018,
       "extSource": "IMDb"
     },
     {
@@ -13819,7 +13819,7 @@
       "id": "aparajito",
       "theme": "fire",
       "extRating": 8.2,
-      "extVotes": 20615,
+      "extVotes": 20618,
       "extSource": "IMDb"
     },
     {
@@ -13866,7 +13866,7 @@
       "id": "mirror-game",
       "theme": "fort",
       "extRating": 8.8,
-      "extVotes": 31251,
+      "extVotes": 31254,
       "extSource": "IMDb"
     },
     {
@@ -13891,7 +13891,7 @@
       "id": "cactus-pears",
       "theme": "cosmos",
       "extRating": 7.4,
-      "extVotes": 1086,
+      "extVotes": 1088,
       "extSource": "IMDb"
     },
     {
@@ -13988,7 +13988,7 @@
       "id": "taandob",
       "theme": "noir",
       "extRating": 7.6,
-      "extVotes": 3829,
+      "extVotes": 3830,
       "extSource": "IMDb"
     },
     {
@@ -14013,7 +14013,7 @@
       "id": "bol-bhavein-na-bol",
       "theme": "storm",
       "extRating": 7.9,
-      "extVotes": 2168,
+      "extVotes": 2172,
       "extSource": "IMDb"
     },
     {
@@ -14135,7 +14135,7 @@
       "id": "raghu-dakat",
       "theme": "cosmos",
       "extRating": 5.5,
-      "extVotes": 4612,
+      "extVotes": 4613,
       "extSource": "IMDb"
     },
     {
@@ -14160,7 +14160,7 @@
       "id": "godzilla-minus-zero",
       "theme": "sakura",
       "extRating": 7.8,
-      "extVotes": 36140,
+      "extVotes": 36244,
       "extSource": "IMDb"
     },
     {
@@ -14185,7 +14185,7 @@
       "id": "i-play-rocky",
       "theme": "seoul",
       "extRating": 8.2,
-      "extVotes": 19514,
+      "extVotes": 19872,
       "extSource": "IMDb"
     },
     {
@@ -14210,7 +14210,7 @@
       "id": "the-cat-in-the-hat",
       "theme": "neon",
       "extRating": 6.5,
-      "extVotes": 2926,
+      "extVotes": 2966,
       "extSource": "IMDb"
     },
     {
@@ -14235,7 +14235,7 @@
       "id": "paper-tiger",
       "theme": "noir",
       "extRating": 7.0,
-      "extVotes": 5548,
+      "extVotes": 5628,
       "extSource": "IMDb"
     },
     {
@@ -14306,8 +14306,8 @@
       "source": "TMDB API",
       "id": "black-gold",
       "theme": "fire",
-      "extRating": 8.4,
-      "extVotes": 544,
+      "extRating": 8.2,
+      "extVotes": 549,
       "extSource": "IMDb"
     },
     {
@@ -14332,7 +14332,7 @@
       "id": "gentleman",
       "theme": "cosmos",
       "extRating": 7.8,
-      "extVotes": 2989,
+      "extVotes": 2991,
       "extSource": "IMDb"
     },
     {
@@ -14357,7 +14357,7 @@
       "id": "doraemon",
       "theme": "seoul",
       "extRating": 8.4,
-      "extVotes": 6003,
+      "extVotes": 6006,
       "extSource": "IMDb"
     },
     {
@@ -14382,7 +14382,7 @@
       "id": "pok-mon",
       "theme": "neon",
       "extRating": 7.6,
-      "extVotes": 58036,
+      "extVotes": 58043,
       "extSource": "IMDb"
     },
     {
@@ -14432,7 +14432,7 @@
       "id": "bleach",
       "theme": "storm",
       "extRating": 8.3,
-      "extVotes": 102284,
+      "extVotes": 102322,
       "extSource": "IMDb"
     },
     {
@@ -14457,7 +14457,7 @@
       "id": "detective-conan",
       "theme": "frost",
       "extRating": 8.5,
-      "extVotes": 19056,
+      "extVotes": 19061,
       "extSource": "IMDb"
     },
     {
@@ -14529,7 +14529,7 @@
       "id": "hunter-x-hunter",
       "theme": "fort",
       "extRating": 9.0,
-      "extVotes": 210679,
+      "extVotes": 210776,
       "extSource": "IMDb"
     },
     {
@@ -14554,7 +14554,7 @@
       "id": "hana-kimi",
       "theme": "cosmos",
       "extRating": 6.5,
-      "extVotes": 649,
+      "extVotes": 651,
       "extSource": "IMDb"
     },
     {
@@ -14579,7 +14579,7 @@
       "id": "re-zero-starting-life-in-another-world",
       "theme": "sakura",
       "extRating": 8.3,
-      "extVotes": 101203,
+      "extVotes": 101259,
       "extSource": "IMDb"
     },
     {
@@ -14604,7 +14604,7 @@
       "id": "dragon-ball-z",
       "theme": "seoul",
       "extRating": 8.8,
-      "extVotes": 106623,
+      "extVotes": 106633,
       "extSource": "IMDb"
     },
     {
@@ -14654,7 +14654,7 @@
       "id": "jojo-s-bizarre-adventure",
       "theme": "noir",
       "extRating": 8.6,
-      "extVotes": 64411,
+      "extVotes": 64448,
       "extSource": "IMDb"
     },
     {
@@ -14726,7 +14726,7 @@
       "id": "the-apothecary-diaries",
       "theme": "fire",
       "extRating": 8.6,
-      "extVotes": 30465,
+      "extVotes": 30490,
       "extSource": "IMDb"
     },
     {
@@ -14798,7 +14798,7 @@
       "id": "fullmetal-alchemist-brotherhood",
       "theme": "cosmos",
       "extRating": 9.1,
-      "extVotes": 263232,
+      "extVotes": 263289,
       "extSource": "IMDb"
     },
     {
@@ -14845,7 +14845,7 @@
       "id": "yu-gi-oh-duel-monsters",
       "theme": "seoul",
       "extRating": 8.2,
-      "extVotes": 4617,
+      "extVotes": 4619,
       "extSource": "IMDb"
     },
     {
@@ -14870,7 +14870,7 @@
       "id": "frieren-beyond-journey-s-end",
       "theme": "neon",
       "extRating": 8.9,
-      "extVotes": 88333,
+      "extVotes": 88379,
       "extSource": "IMDb"
     },
     {
@@ -14895,7 +14895,7 @@
       "id": "mushoku-tensei-jobless-reincarnation",
       "theme": "noir",
       "extRating": 8.2,
-      "extVotes": 68024,
+      "extVotes": 68054,
       "extSource": "IMDb"
     },
     {
@@ -14920,7 +14920,7 @@
       "id": "ranma",
       "theme": "storm",
       "extRating": 7.9,
-      "extVotes": 6767,
+      "extVotes": 6768,
       "extSource": "IMDb"
     },
     {
@@ -14945,7 +14945,7 @@
       "id": "spy-x-family",
       "theme": "frost",
       "extRating": 8.2,
-      "extVotes": 66830,
+      "extVotes": 66851,
       "extSource": "IMDb"
     },
     {
@@ -14970,7 +14970,7 @@
       "id": "inazuma-eleven",
       "theme": "fire",
       "extRating": 8.3,
-      "extVotes": 4638,
+      "extVotes": 4640,
       "extSource": "IMDb"
     },
     {
@@ -14995,7 +14995,7 @@
       "id": "monster",
       "theme": "rain",
       "extRating": 8.8,
-      "extVotes": 78265,
+      "extVotes": 78299,
       "extSource": "IMDb"
     },
     {
@@ -15086,7 +15086,7 @@
       "id": "orb-on-the-movements-of-the-earth",
       "theme": "seoul",
       "extRating": 8.4,
-      "extVotes": 8098,
+      "extVotes": 8105,
       "extSource": "IMDb"
     },
     {
@@ -15299,7 +15299,7 @@
       "id": "the-remarried-empress",
       "theme": "sakura",
       "extRating": 7.7,
-      "extVotes": 2440,
+      "extVotes": 2476,
       "extSource": "IMDb"
     },
     {
@@ -15647,7 +15647,7 @@
       "id": "super-wings",
       "theme": "frost",
       "extRating": 5.9,
-      "extVotes": 596,
+      "extVotes": 597,
       "extSource": "IMDb"
     },
     {
@@ -16064,7 +16064,7 @@
       "id": "c-i-d",
       "theme": "noir",
       "extRating": 7.1,
-      "extVotes": 5972,
+      "extVotes": 5974,
       "extSource": "IMDb"
     },
     {
@@ -16461,7 +16461,7 @@
       "id": "devon-ke-dev-mahadev",
       "theme": "cosmos",
       "extRating": 9.2,
-      "extVotes": 5777,
+      "extVotes": 5779,
       "extSource": "IMDb"
     },
     {
@@ -16633,7 +16633,7 @@
       "id": "iss-pyaar-ko-kya-naam-doon",
       "theme": "fire",
       "extRating": 7.6,
-      "extVotes": 4966,
+      "extVotes": 4968,
       "extSource": "IMDb"
     },
     {
@@ -16755,7 +16755,7 @@
       "id": "pavitra-rishta",
       "theme": "seoul",
       "extRating": 6.4,
-      "extVotes": 2033,
+      "extVotes": 2034,
       "extSource": "IMDb"
     },
     {
@@ -17005,7 +17005,7 @@
       "id": "the-lord-of-the-rings-the-rings-of-power",
       "theme": "seoul",
       "extRating": 6.8,
-      "extVotes": 457728,
+      "extVotes": 457897,
       "extSource": "IMDb"
     },
     {
@@ -17030,7 +17030,7 @@
       "id": "doctor-who",
       "theme": "neon",
       "extRating": 8.5,
-      "extVotes": 265167,
+      "extVotes": 265183,
       "extSource": "IMDb"
     },
     {
@@ -17055,7 +17055,7 @@
       "id": "the-rookie",
       "theme": "noir",
       "extRating": 8.0,
-      "extVotes": 140923,
+      "extVotes": 140966,
       "extSource": "IMDb"
     },
     {
@@ -17080,7 +17080,7 @@
       "id": "breaking-bad",
       "theme": "storm",
       "extRating": 9.5,
-      "extVotes": 2713857,
+      "extVotes": 2714274,
       "extSource": "IMDb"
     },
     {
@@ -17130,7 +17130,7 @@
       "id": "two-and-a-half-men",
       "theme": "fire",
       "extRating": 7.1,
-      "extVotes": 302670,
+      "extVotes": 302694,
       "extSource": "IMDb"
     },
     {
@@ -17155,7 +17155,7 @@
       "id": "the-office",
       "theme": "rain",
       "extRating": 9.0,
-      "extVotes": 861893,
+      "extVotes": 862017,
       "extSource": "IMDb"
     },
     {
@@ -17180,7 +17180,7 @@
       "id": "slow-horses",
       "theme": "fort",
       "extRating": 8.4,
-      "extVotes": 174463,
+      "extVotes": 174590,
       "extSource": "IMDb"
     },
     {
@@ -17205,7 +17205,7 @@
       "id": "the-west-wing",
       "theme": "cosmos",
       "extRating": 8.9,
-      "extVotes": 102509,
+      "extVotes": 102528,
       "extSource": "IMDb"
     },
     {
@@ -17230,7 +17230,7 @@
       "id": "it-s-always-sunny-in-philadelphia",
       "theme": "sakura",
       "extRating": 8.8,
-      "extVotes": 288095,
+      "extVotes": 288121,
       "extSource": "IMDb"
     },
     {
@@ -17255,7 +17255,7 @@
       "id": "the-gilded-age",
       "theme": "seoul",
       "extRating": 8.1,
-      "extVotes": 57582,
+      "extVotes": 57656,
       "extSource": "IMDb"
     },
     {
@@ -17280,7 +17280,7 @@
       "id": "the-tonight-show-starring-johnny-carson",
       "theme": "neon",
       "extRating": 8.5,
-      "extVotes": 4671,
+      "extVotes": 4672,
       "extSource": "IMDb"
     },
     {
@@ -17305,7 +17305,7 @@
       "id": "the-tonight-show-starring-jimmy-fallon",
       "theme": "noir",
       "extRating": 7.0,
-      "extVotes": 20440,
+      "extVotes": 20441,
       "extSource": "IMDb"
     },
     {
@@ -17330,7 +17330,7 @@
       "id": "the-wire",
       "theme": "storm",
       "extRating": 9.3,
-      "extVotes": 445649,
+      "extVotes": 445727,
       "extSource": "IMDb"
     },
     {
@@ -17355,7 +17355,7 @@
       "id": "call-the-midwife",
       "theme": "frost",
       "extRating": 8.6,
-      "extVotes": 36557,
+      "extVotes": 36562,
       "extSource": "IMDb"
     },
     {
@@ -17380,7 +17380,7 @@
       "id": "ozark",
       "theme": "fire",
       "extRating": 8.4,
-      "extVotes": 403942,
+      "extVotes": 403987,
       "extSource": "IMDb"
     },
     {
@@ -17405,7 +17405,7 @@
       "id": "3rd-rock-from-the-sun",
       "theme": "rain",
       "extRating": 7.8,
-      "extVotes": 60108,
+      "extVotes": 60112,
       "extSource": "IMDb"
     },
     {
@@ -17430,7 +17430,7 @@
       "id": "the-daily-show",
       "theme": "fort",
       "extRating": 8.3,
-      "extVotes": 50021,
+      "extVotes": 50023,
       "extSource": "IMDb"
     },
     {
@@ -17455,7 +17455,7 @@
       "id": "late-show-with-david-letterman",
       "theme": "cosmos",
       "extRating": 7.0,
-      "extVotes": 14987,
+      "extVotes": 14988,
       "extSource": "IMDb"
     },
     {
@@ -17480,7 +17480,7 @@
       "id": "the-late-show-with-stephen-colbert",
       "theme": "sakura",
       "extRating": 7.2,
-      "extVotes": 17159,
+      "extVotes": 17160,
       "extSource": "IMDb"
     },
     {
@@ -17505,7 +17505,7 @@
       "id": "late-night-with-seth-meyers",
       "theme": "seoul",
       "extRating": 6.4,
-      "extVotes": 8821,
+      "extVotes": 8822,
       "extSource": "IMDb"
     },
     {
@@ -17530,7 +17530,7 @@
       "id": "how-i-met-your-mother",
       "theme": "neon",
       "extRating": 8.3,
-      "extVotes": 794419,
+      "extVotes": 794474,
       "extSource": "IMDb"
     },
     {
@@ -17555,7 +17555,7 @@
       "id": "law-order",
       "theme": "noir",
       "extRating": 7.8,
-      "extVotes": 52972,
+      "extVotes": 52984,
       "extSource": "IMDb"
     },
     {
@@ -17580,7 +17580,7 @@
       "id": "law-order-special-victims-unit",
       "theme": "storm",
       "extRating": 8.1,
-      "extVotes": 149587,
+      "extVotes": 149604,
       "extSource": "IMDb"
     },
     {
@@ -17605,7 +17605,7 @@
       "id": "the-mentalist",
       "theme": "frost",
       "extRating": 8.2,
-      "extVotes": 266685,
+      "extVotes": 266863,
       "extSource": "IMDb"
     },
     {
@@ -17630,7 +17630,7 @@
       "id": "killing-eve",
       "theme": "fire",
       "extRating": 8.0,
-      "extVotes": 157393,
+      "extVotes": 157419,
       "extSource": "IMDb"
     },
     {
@@ -17655,7 +17655,7 @@
       "id": "the-bear",
       "theme": "rain",
       "extRating": 8.5,
-      "extVotes": 331486,
+      "extVotes": 331549,
       "extSource": "IMDb"
     },
     {
@@ -17680,7 +17680,7 @@
       "id": "er",
       "theme": "fort",
       "extRating": 7.9,
-      "extVotes": 81567,
+      "extVotes": 81572,
       "extSource": "IMDb"
     },
     {
@@ -17705,7 +17705,7 @@
       "id": "locke-key",
       "theme": "cosmos",
       "extRating": 7.3,
-      "extVotes": 110554,
+      "extVotes": 110571,
       "extSource": "IMDb"
     },
     {
@@ -17733,7 +17733,7 @@
       "id": "the-lunchbox",
       "theme": "sakura",
       "extRating": 7.8,
-      "extVotes": 70874,
+      "extVotes": 70890,
       "extSource": "IMDb"
     },
     {
@@ -17761,7 +17761,7 @@
       "id": "padmaavat",
       "theme": "seoul",
       "extRating": 7.1,
-      "extVotes": 42270,
+      "extVotes": 42278,
       "extSource": "IMDb"
     },
     {
@@ -17789,7 +17789,7 @@
       "id": "tiger-3",
       "theme": "neon",
       "extRating": 5.6,
-      "extVotes": 57209,
+      "extVotes": 57214,
       "extSource": "IMDb"
     },
     {
@@ -17817,7 +17817,7 @@
       "id": "ra-one",
       "theme": "noir",
       "extRating": 5.0,
-      "extVotes": 53463,
+      "extVotes": 53470,
       "extSource": "IMDb"
     },
     {
@@ -17845,7 +17845,7 @@
       "id": "happy-new-year",
       "theme": "storm",
       "extRating": 5.1,
-      "extVotes": 45575,
+      "extVotes": 45579,
       "extSource": "IMDb"
     },
     {
@@ -18125,7 +18125,7 @@
       "id": "crazy-kalyanam",
       "theme": "sakura",
       "extRating": 7.5,
-      "extVotes": 651,
+      "extVotes": 652,
       "extSource": "IMDb"
     },
     {
@@ -18317,8 +18317,8 @@
       "source": "TMDB API",
       "id": "kaali-kheti",
       "theme": "fort",
-      "extRating": 6.5,
-      "extVotes": 5255,
+      "extRating": 6.4,
+      "extVotes": 5256,
       "extSource": "IMDb"
     },
     {
@@ -18600,7 +18600,7 @@
       "theme": "fire",
       "extBuzz": 42,
       "extRating": 7.8,
-      "extVotes": 1052,
+      "extVotes": 1142,
       "extSource": "IMDb"
     },
     {
@@ -18629,7 +18629,7 @@
       "theme": "storm",
       "extBuzz": 42,
       "extRating": 6.9,
-      "extVotes": 865,
+      "extVotes": 950,
       "extSource": "IMDb"
     },
     {
@@ -18657,7 +18657,7 @@
       "id": "don",
       "theme": "seoul",
       "extRating": 7.2,
-      "extVotes": 45309,
+      "extVotes": 45312,
       "extSource": "IMDb"
     },
     {
@@ -18685,7 +18685,7 @@
       "id": "dilwale",
       "theme": "neon",
       "extRating": 5.1,
-      "extVotes": 42951,
+      "extVotes": 42953,
       "extSource": "IMDb"
     },
     {
@@ -18713,7 +18713,7 @@
       "id": "how-to-rob-a-bank",
       "theme": "frost",
       "extRating": 6.3,
-      "extVotes": 7791,
+      "extVotes": 8725,
       "extSource": "IMDb"
     },
     {
@@ -18741,7 +18741,7 @@
       "id": "mutiny",
       "theme": "fire",
       "extRating": 5.7,
-      "extVotes": 29561,
+      "extVotes": 29660,
       "extSource": "IMDb"
     },
     {
@@ -18769,7 +18769,7 @@
       "id": "spider-man-into-the-spider-verse",
       "theme": "rain",
       "extRating": 8.4,
-      "extVotes": 827955,
+      "extVotes": 828152,
       "extSource": "IMDb"
     },
     {
@@ -18797,7 +18797,7 @@
       "id": "the-holiday",
       "theme": "fort",
       "extRating": 7.0,
-      "extVotes": 375766,
+      "extVotes": 376003,
       "extSource": "IMDb"
     },
     {
@@ -18825,7 +18825,7 @@
       "id": "aadu-3",
       "theme": "sakura",
       "extRating": 6.1,
-      "extVotes": 2159,
+      "extVotes": 2161,
       "extSource": "IMDb"
     },
     {
@@ -18881,7 +18881,7 @@
       "id": "enthiran",
       "theme": "neon",
       "extRating": 7.2,
-      "extVotes": 34585,
+      "extVotes": 34593,
       "extSource": "IMDb"
     },
     {
@@ -18909,7 +18909,7 @@
       "id": "once-more",
       "theme": "noir",
       "extRating": 5.6,
-      "extVotes": 374,
+      "extVotes": 379,
       "extSource": "IMDb"
     },
     {
@@ -18937,7 +18937,7 @@
       "id": "with-love",
       "theme": "storm",
       "extRating": 7.6,
-      "extVotes": 7553,
+      "extVotes": 7565,
       "extSource": "IMDb"
     },
     {
@@ -19101,8 +19101,8 @@
       "source": "TMDB API",
       "id": "bouma",
       "theme": "neon",
-      "extRating": 8.2,
-      "extVotes": 1328,
+      "extRating": 7.7,
+      "extVotes": 1533,
       "extSource": "IMDb"
     },
     {
@@ -19320,7 +19320,7 @@
       "id": "coronation-street",
       "theme": "seoul",
       "extRating": 5.6,
-      "extVotes": 6768,
+      "extVotes": 6771,
       "extSource": "IMDb"
     },
     {
@@ -19509,7 +19509,7 @@
       "theme": "rain",
       "extBuzz": 42,
       "extRating": 8.1,
-      "extVotes": 6760,
+      "extVotes": 6924,
       "extSource": "IMDb"
     },
     {
@@ -19590,7 +19590,7 @@
       "theme": "sakura",
       "extBuzz": 42,
       "extRating": 6.8,
-      "extVotes": 190,
+      "extVotes": 192,
       "extSource": "IMDb"
     },
     {
@@ -19775,7 +19775,7 @@
       "theme": "cosmos",
       "extBuzz": 42,
       "extRating": 7.6,
-      "extVotes": 523,
+      "extVotes": 533,
       "extSource": "IMDb"
     },
     {
@@ -19831,7 +19831,7 @@
       "id": "chennai-express",
       "theme": "fire",
       "extRating": 6.3,
-      "extVotes": 74732,
+      "extVotes": 74741,
       "extSource": "IMDb"
     },
     {
@@ -19859,7 +19859,7 @@
       "id": "krishnavataram-part-1-the-heart-hridayam",
       "theme": "rain",
       "extRating": 7.5,
-      "extVotes": 2339,
+      "extVotes": 2341,
       "extSource": "IMDb"
     },
     {
@@ -19887,7 +19887,7 @@
       "id": "uri-the-surgical-strike",
       "theme": "fort",
       "extRating": 8.2,
-      "extVotes": 86334,
+      "extVotes": 86344,
       "extSource": "IMDb"
     },
     {
@@ -19940,7 +19940,7 @@
       "id": "whiplash",
       "theme": "sakura",
       "extRating": 8.5,
-      "extVotes": 1196957,
+      "extVotes": 1197159,
       "extSource": "IMDb"
     },
     {
@@ -19996,7 +19996,7 @@
       "id": "singam-2",
       "theme": "noir",
       "extRating": 6.4,
-      "extVotes": 8583,
+      "extVotes": 8585,
       "extSource": "IMDb"
     },
     {
@@ -20105,7 +20105,7 @@
       "id": "sailor-moon",
       "theme": "fort",
       "extRating": 7.7,
-      "extVotes": 9343,
+      "extVotes": 9345,
       "extSource": "IMDb"
     },
     {
@@ -20161,7 +20161,7 @@
       "id": "csi-crime-scene-investigation",
       "theme": "sakura",
       "extRating": 7.7,
-      "extVotes": 95332,
+      "extVotes": 95336,
       "extSource": "IMDb"
     },
     {
@@ -20189,7 +20189,7 @@
       "id": "all-my-children",
       "theme": "seoul",
       "extRating": 6.9,
-      "extVotes": 3691,
+      "extVotes": 3690,
       "extSource": "IMDb"
     },
     {
@@ -20217,7 +20217,7 @@
       "id": "american-dad",
       "theme": "neon",
       "extRating": 7.4,
-      "extVotes": 146514,
+      "extVotes": 146527,
       "extSource": "IMDb"
     },
     {
@@ -20272,8 +20272,8 @@
       "source": "TMDB API",
       "id": "prahaar-the-untold-story-of-ujjwal-nikam",
       "theme": "storm",
-      "extRating": 8.5,
-      "extVotes": 3836,
+      "extRating": 8.4,
+      "extVotes": 3917,
       "extSource": "IMDb"
     },
     {
@@ -20329,7 +20329,7 @@
       "id": "crew",
       "theme": "fire",
       "extRating": 5.8,
-      "extVotes": 40023,
+      "extVotes": 40025,
       "extSource": "IMDb"
     },
     {
@@ -20357,7 +20357,7 @@
       "id": "dhoom-2",
       "theme": "rain",
       "extRating": 6.6,
-      "extVotes": 33723,
+      "extVotes": 33726,
       "extSource": "IMDb"
     },
     {
@@ -20385,7 +20385,7 @@
       "id": "inglourious-basterds",
       "theme": "cosmos",
       "extRating": 8.4,
-      "extVotes": 1834871,
+      "extVotes": 1835090,
       "extSource": "IMDb"
     },
     {
@@ -20413,7 +20413,7 @@
       "id": "digger",
       "theme": "sakura",
       "extRating": 7.5,
-      "extVotes": 49809,
+      "extVotes": 50085,
       "extSource": "IMDb"
     },
     {
@@ -20525,7 +20525,7 @@
       "id": "coolie",
       "theme": "rain",
       "extRating": 6.0,
-      "extVotes": 25678,
+      "extVotes": 25681,
       "extSource": "IMDb"
     },
     {
@@ -20743,7 +20743,7 @@
       "id": "tracker",
       "theme": "rain",
       "extRating": 7.2,
-      "extVotes": 32682,
+      "extVotes": 32697,
       "extSource": "IMDb"
     },
     {
@@ -20799,7 +20799,7 @@
       "id": "jeopardy",
       "theme": "cosmos",
       "extRating": 8.3,
-      "extVotes": 9189,
+      "extVotes": 9188,
       "extSource": "IMDb"
     },
     {
@@ -20855,7 +20855,7 @@
       "id": "top-of-the-pops",
       "theme": "seoul",
       "extRating": 6.9,
-      "extVotes": 1231,
+      "extVotes": 1232,
       "extSource": "IMDb"
     },
     {
@@ -20884,6 +20884,582 @@
       "theme": "neon",
       "extRating": 8.4,
       "extVotes": 39766,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:14070",
+      "name": "Ghajini",
+      "genre": "Action · Romance · Hindi",
+      "group": "Bollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2008-12-25",
+      "year": 2008,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vBhm6UIfelgHzTNxecQFwzromYS.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 7.0,
+      "tmdbVotes": 488,
+      "tmdbBuzz": 43,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A man suffering from anterograde amnesia as a result of a violent attack in the past sets out to avenge his girlfriend's death with the aid of photographs, notes and tattoos all over his body.",
+      "source": "TMDB API",
+      "id": "ghajini",
+      "theme": "noir",
+      "extRating": 7.4,
+      "extVotes": 73255,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1169516",
+      "name": "Welcome To The Jungle",
+      "genre": "Action · Comedy · Hindi",
+      "group": "Bollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-06-25",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/1JlfUuvvX5xLP2LIDah4JhWUtTx.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 5.0,
+      "tmdbVotes": 46,
+      "tmdbBuzz": 42,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A group of quirky characters gets stuck in a dangerous jungle during a chaotic mission. Filled with confusion, criminals, and hilarious situations, they must work together to survive and find their way out.",
+      "source": "TMDB API",
+      "id": "welcome-to-the-jungle",
+      "theme": "storm",
+      "extRating": 3.9,
+      "extVotes": 24171,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1842226",
+      "name": "Banaras",
+      "genre": "Drama · Hindi",
+      "group": "Bollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-11-22",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xxeL3DKl5rFMdAe8qT9f4fyuko4.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 42,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Torn apart by patriarchy and a musical legacy's inheritance, a family seeks answers along the Ganges. At the Maha Kumbh Mela, humanity's greatest gathering, the river's eternal, sacred spirit—alive in every note—ends their search.",
+      "source": "TMDB API",
+      "id": "banaras",
+      "theme": "frost"
+    },
+    {
+      "extKey": "tmdb:movie:62",
+      "name": "2001: A Space Odyssey",
+      "genre": "Sci-Fi · Mystery · English",
+      "group": "Hollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "1968-04-02",
+      "year": 1968,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 8.0,
+      "tmdbVotes": 13265,
+      "tmdbBuzz": 66,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+      "source": "TMDB API",
+      "id": "2001-a-space-odyssey",
+      "theme": "fire",
+      "extRating": 8.3,
+      "extVotes": 799175,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1624274",
+      "name": "Aaram",
+      "genre": "Crime · Thriller · Malayalam",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-09-25",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 2,
+      "tmdbBuzz": 56,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+      "source": "TMDB API",
+      "id": "aaram",
+      "theme": "cosmos",
+      "extRating": 6.8,
+      "extVotes": 70,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1655020",
+      "name": "John Doe",
+      "genre": "Action · Mystery · Tamil",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-11-13",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 3,
+      "tmdbBuzz": 51,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "source": "TMDB API",
+      "id": "john-doe",
+      "theme": "sakura",
+      "extRating": 8.2,
+      "extVotes": 2380,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1588472",
+      "name": "L&O - Law and Order",
+      "genre": "Crime · Thriller · Malayalam",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-09-18",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kOxmjIcNGx5Yq7Nms4oLWNDWrr1.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 49,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "After losing his son to a drug empire, DYSP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown",
+      "source": "TMDB API",
+      "id": "l-o-law-and-order",
+      "theme": "seoul",
+      "extRating": 6.1,
+      "extVotes": 1160,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:77802",
+      "name": "Kathi Kantha Rao",
+      "genre": "Comedy · Telugu",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2010-12-10",
+      "year": 2010,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lN305RUQgzKycvtZCyYturoQUB7.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 4,
+      "tmdbBuzz": 46,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Kathi Kantha Rao is a comedy flick. In which, Allari Naresh playing the title role and \"Kathi\" is the surname of the hero in this movie. Kathi Kantha Rao story revolves around a constable with four sisters and excess family problems. But ho",
+      "source": "TMDB API",
+      "id": "kathi-kantha-rao",
+      "theme": "neon"
+    },
+    {
+      "extKey": "tmdb:movie:78958",
+      "name": "Vaanchinathan",
+      "genre": "Action · Drama · Tamil",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2001-01-14",
+      "year": 2001,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/e87AYobsbiEJvjGOnBQP8HVaiPf.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 3,
+      "tmdbBuzz": 46,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Vaanchinathan, a straightforward policeman, is not allergic to exploiting the loopholes in the law to eliminate the criminals who have thus far not been punished by the judiciary.",
+      "source": "TMDB API",
+      "id": "vaanchinathan",
+      "theme": "noir",
+      "extRating": 6.5,
+      "extVotes": 72,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:200013",
+      "name": "Ongole Githa",
+      "genre": "Action · Comedy · Telugu",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2013-02-01",
+      "year": 2013,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qPMdEk1Cqz8MFxjk2QccF7xPSIj.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 4.2,
+      "tmdbVotes": 10,
+      "tmdbBuzz": 46,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "White enters the Chilli market yard in Ongole at the age of 12. Adikeshava is the chairman of that Chilli yard. White comes to know of Adikeshava's real character and asks him to arrange a marriage with his daughter in certain situations to",
+      "source": "TMDB API",
+      "id": "ongole-githa",
+      "theme": "storm",
+      "extRating": 5.1,
+      "extVotes": 629,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:132440",
+      "name": "Current",
+      "genre": "Romance · Drama · Telugu",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2009-06-18",
+      "year": 2009,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rw4UnqZmNIFhAWd7KvDSrJcUPjJ.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 2,
+      "tmdbBuzz": 44,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A carefree college student wins over his practical classmate, only for their clashing outlooks on life to tear them apart—testing if love can bridge the divide.",
+      "source": "TMDB API",
+      "id": "current",
+      "theme": "frost",
+      "extRating": 5.4,
+      "extVotes": 139,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:302435",
+      "name": "Ashi Hi Banwa Banwi",
+      "genre": "Comedy · Marathi",
+      "group": "Regional",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "1988-09-23",
+      "year": 1988,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8zXUSyDaJKPNyAMjzaEf9fSyTqz.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 7.9,
+      "tmdbVotes": 12,
+      "tmdbBuzz": 36,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Chaos ensues when two brothers, Dhananjay and Shantanu, force two friends to pose as their wives as their landlady allows only married couples as tenants.",
+      "source": "TMDB API",
+      "id": "ashi-hi-banwa-banwi",
+      "theme": "rain",
+      "extRating": 9.0,
+      "extVotes": 2430,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1134260",
+      "name": "Frame",
+      "genre": "Drama · Marathi",
+      "group": "Regional",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-07-10",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4kFmwVtxbxNo5gpL6U8drf5fQx5.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 2,
+      "tmdbBuzz": 36,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Bound by the profession but divided by their beliefs, two journalists face a life‑changing reckoning.",
+      "source": "TMDB API",
+      "id": "frame",
+      "theme": "fort",
+      "extRating": 7.2,
+      "extVotes": 164,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:movie:1591522",
+      "name": "The Eken: Kerala-e Kurukshetra",
+      "genre": "Comedy · Mystery · Bengali",
+      "group": "Regional",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2026-10-15",
+      "year": 2026,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xO0KApYGFu4V1obQzJIcU6GLy5j.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 37,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A few mysterious men from Kochi arrive out of nowhere and whisk away the ever-baffling Eken Babu to Kerala. As confusion turns into curiosity, Eken finds himself at the centre of a bizarre new mystery.",
+      "source": "TMDB API",
+      "id": "the-eken-kerala-e-kurukshetra",
+      "theme": "cosmos",
+      "extRating": 6.0,
+      "extVotes": 105,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:tv:37807",
+      "name": "Beyblade: Metal Fight Beyblade",
+      "genre": "Animation · Mystery · Japanese",
+      "group": "Anime",
+      "format": "OTT",
+      "platform": "Streaming",
+      "date": "2009-04-05",
+      "year": 2009,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/AvzR1LroQFPs8mtvW761BZX92qx.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 7.4,
+      "tmdbVotes": 45,
+      "tmdbBuzz": 72,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A new cast of characters take on the continued battle between good and evil. Gingka, our hero, and his group of loyal friends take on a dangerous group called the Dark Nebula. Dark Nebula’s mission is to take over the world and unleash thei",
+      "source": "TMDB API",
+      "id": "beyblade-metal-fight-beyblade",
+      "theme": "sakura"
+    },
+    {
+      "extKey": "tmdb:tv:1293",
+      "name": "The Clinic for Married Couples: Love and War",
+      "genre": "Drama · Korean",
+      "group": "Korean",
+      "format": "OTT",
+      "platform": "Streaming",
+      "date": "1999-10-22",
+      "year": 1999,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/iytyBMCQSz3MTRmARLuMMu1ZTy0.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 74,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "The Clinic for Married Couples: Love and War, aka Husbands and Wives: Love or War, is a South Korean TV program.",
+      "source": "TMDB API",
+      "id": "the-clinic-for-married-couples-love-and-war",
+      "theme": "seoul"
+    },
+    {
+      "extKey": "tmdb:tv:79673",
+      "name": "Mere Angne Mein",
+      "genre": "Drama · Hindi",
+      "group": "Web Series",
+      "format": "OTT",
+      "platform": "OTT Series",
+      "date": "2015-06-15",
+      "year": 2015,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2hYoOkI6KYvSTdxcaL2qxugWImM.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 71,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Mere Angne Mein (Hindi Web Series).",
+      "source": "TMDB API",
+      "id": "mere-angne-mein",
+      "theme": "neon",
+      "extRating": 8.3,
+      "extVotes": 61,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:tv:502",
+      "name": "Sesame Street",
+      "genre": "Comedy · English",
+      "group": "Web Series",
+      "format": "OTT",
+      "platform": "OTT Series",
+      "date": "1969-11-10",
+      "year": 1969,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 7.1,
+      "tmdbVotes": 306,
+      "tmdbBuzz": 85,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
+      "source": "TMDB API",
+      "id": "sesame-street",
+      "theme": "noir",
+      "extRating": 8.1,
+      "extVotes": 17484,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:tv:3091",
+      "name": "Family Affairs",
+      "genre": "Drama · English",
+      "group": "Web Series",
+      "format": "OTT",
+      "platform": "OTT Series",
+      "date": "1997-03-30",
+      "year": 1997,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oVzzgkPAf9eN4NNGFcZ5amk8NZF.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 6,
+      "tmdbBuzz": 84,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Focuses on the lives of residents in the fictional London suburb of Charnham.",
+      "source": "TMDB API",
+      "id": "family-affairs",
+      "theme": "storm",
+      "extRating": 5.4,
+      "extVotes": 201,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:tv:153312",
+      "name": "Tulsa King",
+      "genre": "Crime · Drama · English",
+      "group": "Web Series",
+      "format": "OTT",
+      "platform": "OTT Series",
+      "date": "2022-11-13",
+      "year": 2022,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 8.3,
+      "tmdbVotes": 3008,
+      "tmdbBuzz": 84,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a",
+      "source": "TMDB API",
+      "id": "tulsa-king",
+      "theme": "frost",
+      "extRating": 7.9,
+      "extVotes": 126537,
+      "extSource": "IMDb"
+    },
+    {
+      "extKey": "tmdb:tv:1667",
+      "name": "Saturday Night Live",
+      "genre": "Comedy · English",
+      "group": "Web Series",
+      "format": "OTT",
+      "platform": "OTT Series",
+      "date": "1975-10-11",
+      "year": 1975,
+      "runtime": "Series",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": 6.9,
+      "tmdbVotes": 562,
+      "tmdbBuzz": 83,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members",
+      "source": "TMDB API",
+      "id": "saturday-night-live",
+      "theme": "fire",
+      "extRating": 8.0,
+      "extVotes": 58720,
       "extSource": "IMDb"
     }
   ],
@@ -21254,7 +21830,7 @@
       "source": "TMDB API",
       "id": "tumbbad-ii",
       "theme": "neon",
-      "extBuzz": 57
+      "extBuzz": 86
     },
     {
       "extKey": "tmdb:movie:1540136",
@@ -22059,7 +22635,7 @@
       "source": "TMDB API",
       "id": "king-100",
       "theme": "frost",
-      "extBuzz": 42
+      "extBuzz": 99
     },
     {
       "extKey": "tmdb:movie:1632665",
@@ -23604,6 +24180,84 @@
       "source": "TMDB API",
       "id": "arjunan-per-paththu",
       "theme": "noir",
+      "extBuzz": 42
+    },
+    {
+      "extKey": "tmdb:movie:1860953",
+      "name": "No Way Home",
+      "genre": "Horror · English",
+      "group": "Hollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2027-01-13",
+      "year": 2027,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tKkMcSYR9NPKyy09vpXY8KlAuKt.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 48,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "Behind every secret lies a greater lie. When an unknown entity appears, reality begins to fracture as long-hidden truths and an ancient conspiracy collide, revealing a mystery that was never meant to be uncovered.",
+      "source": "TMDB API",
+      "id": "no-way-home",
+      "theme": "rain",
+      "extBuzz": 42
+    },
+    {
+      "extKey": "tmdb:movie:1461519",
+      "name": "A Minecraft Movie Squared",
+      "genre": "Family · Fantasy · English",
+      "group": "Hollywood",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2027-07-22",
+      "year": 2027,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 47,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "The second installment in the franchise. Plot TBA.",
+      "source": "TMDB API",
+      "id": "a-minecraft-movie-squared",
+      "theme": "fort",
+      "extBuzz": 42
+    },
+    {
+      "extKey": "tmdb:movie:1874510",
+      "name": "Saagaavaram",
+      "genre": "Drama · Tamil",
+      "group": "South Indian",
+      "format": "Theatre",
+      "platform": "Theatrical",
+      "date": "2027-01-08",
+      "year": 2027,
+      "runtime": "Feature Film",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg",
+      "posterType": "poster",
+      "posterLicense": "TMDB Developer (Non-Commercial Beta)",
+      "posterAttribution": "TMDB",
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "tmdbBuzz": 36,
+      "trailerUrl": "",
+      "cast": [],
+      "creator": "TMDB",
+      "synopsis": "A man who believes money is the only thing that matters, ignores people, family and nature.  A miraculous event in his life opens his eyes to the greatness and power of love.  Not just him... but it changes the world around him.  “Love is t",
+      "source": "TMDB API",
+      "id": "saagaavaram",
+      "theme": "fire",
       "extBuzz": 42
     }
   ]
